@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#233863">
+  <meta name="description" content="Joey 的 2027 全年出境旅行主规划：杭州出发 · 五一意大利 + 9月初首尔大促 + 11月底日本关西红叶黑五 · 机酒拆分预算与月度待办打勾清单。">
+  <title>Joey 的 2027 全年旅行规划 & 月度执行清单</title>
+  <style>
+    :root {
+      --navy: #233863;
+      --navy-dark: #182747;
+      --navy-soft: #edf2fc;
+      --rose: #b8476e;
+      --rose-soft: #fceef3;
+      --green: #1d7858;
+      --green-soft: #e6f6ef;
+      --amber: #a35c14;
+      --amber-soft: #fff4e3;
+      --purple: #6342b0;
+      --purple-soft: #f2edff;
+      --red: #b9382c;
+      --red-soft: #ffecea;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --border: #e2e7f1;
+      --text: #222e46;
+      --muted: #69758a;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-size: 15.5px; line-height: 1.6; }
+    button, a { font: inherit; }
+    button { cursor: pointer; }
+    a { color: #2f59a8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .page-shell { max-width: 1100px; margin: 0 auto; padding: 0 22px 56px; }
+
+    /* Topbar */
+    .topbar { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 760; letter-spacing: .01em; }
+    .brand-mark { width: 34px; height: 34px; border-radius: 11px; background: linear-gradient(135deg, #233863, #3d6cb9); color: #fff; display: grid; place-items: center; font-size: 16px; font-weight: 800; }
+    .top-pills { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .pill { font-size: 12.5px; font-weight: 700; padding: 5px 12px; border-radius: 99px; white-space: nowrap; }
+    .pill-rose { background: var(--rose-soft); color: var(--rose); }
+    .pill-green { background: var(--green-soft); color: var(--green); }
+
+    /* Hero */
+    .hero {
+      position: relative; overflow: hidden; border-radius: 28px;
+      background: linear-gradient(130deg, #1d315c 0%, #2c4a82 54%, #4f5d95 100%);
+      color: #fff; padding: 36px 42px; box-shadow: 0 14px 36px rgba(27, 45, 84, .16);
+    }
+    .hero::after {
+      content: ""; position: absolute; right: -60px; top: -60px; width: 320px; height: 320px;
+      border-radius: 50%; background: radial-gradient(circle, rgba(255,196,218,.26), transparent 68%);
+      pointer-events: none;
+    }
+    .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #f9bfd2; }
+    .hero h1 { font-size: clamp(28px, 3.6vw, 44px); line-height: 1.18; letter-spacing: -.03em; margin: 10px 0 12px; }
+    .hero-desc { font-size: 15.5px; color: rgba(255,255,255,.86); max-width: 720px; margin: 0 0 22px; }
+    .hero-route {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      background: rgba(255,255,255,.11); backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 13px 16px;
+    }
+    .route-stop { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; }
+    .route-stop small { font-weight: 500; opacity: .82; font-size: 12.5px; }
+    .route-arrow { opacity: .55; font-weight: 700; }
+
+    /* Quick Facts */
+    .quick-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0 24px; }
+    .fact-card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 17px 19px; display: flex; flex-direction: column; gap: 3px; }
+    .fact-card span { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+    .fact-card strong { font-size: 20px; line-height: 1.28; color: var(--navy); }
+    .fact-card small { font-size: 12.5px; color: var(--muted); }
+
+    /* Sticky Navigation Tabs */
+    .main-tabs {
+      position: sticky; top: 0; z-index: 20; display: flex; gap: 8px; flex-wrap: wrap;
+      background: rgba(246, 248, 252, .93); backdrop-filter: blur(14px);
+      padding: 11px 0; border-bottom: 1px solid var(--border); margin-bottom: 22px;
+    }
+    .main-tab {
+      border: 1px solid transparent; background: transparent; color: #566379;
+      padding: 9px 17px; border-radius: 12px; font-weight: 700; font-size: 14.5px;
+      display: flex; align-items: center; gap: 7px; transition: all .15s;
+    }
+    .main-tab:hover { background: #e9eef8; color: var(--navy); }
+    .main-tab.active { background: var(--navy); color: #fff; box-shadow: 0 4px 12px rgba(35, 56, 99, .18); }
+    .tab-count { font-size: 11.5px; padding: 1px 7px; border-radius: 99px; background: rgba(255,255,255,.2); }
+    .main-tab:not(.active) .tab-count { background: #e3e9f4; color: var(--navy); }
+
+    .view { display: none; }
+    .view.active { display: block; }
+
+    .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin: 10px 0 18px; flex-wrap: wrap; }
+    .section-head h2 { font-size: 25px; letter-spacing: -.02em; margin: 3px 0 0; }
+    .section-head p { font-size: 13.5px; color: var(--muted); margin: 0; max-width: 480px; }
+    .sec-eyebrow { font-size: 11.5px; font-weight: 800; letter-spacing: .14em; color: var(--rose); text-transform: uppercase; }
+
+    /* Trip Cards (Tab 1) */
+    .trip-grid { display: flex; flex-direction: column; gap: 18px; }
+    .trip-card {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 24px;
+      padding: 24px 26px; box-shadow: 0 6px 24px rgba(28, 44, 78, .04);
+    }
+    .trip-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap; border-bottom: 1px solid #eef1f7; padding-bottom: 15px; margin-bottom: 16px; }
+    .trip-step { font-size: 12px; font-weight: 800; letter-spacing: .08em; color: var(--rose); text-transform: uppercase; }
+    .trip-title { font-size: 23px; font-weight: 800; margin: 3px 0 5px; color: var(--navy-dark); }
+    .trip-sub { font-size: 13.5px; color: var(--muted); margin: 0; }
+    .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .badge { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 99px; white-space: nowrap; }
+    .b-navy { background: var(--navy-soft); color: var(--navy); }
+    .b-rose { background: var(--rose-soft); color: var(--rose); }
+    .b-green { background: var(--green-soft); color: var(--green); }
+    .b-amber { background: var(--amber-soft); color: var(--amber); }
+    .b-purple { background: var(--purple-soft); color: var(--purple); }
+
+    .trip-cols { display: grid; grid-template-columns: 1fr 1.15fr; gap: 16px; }
+    .info-panel { background: #f8fafe; border: 1px solid #e6ecf7; border-radius: 16px; padding: 15px 17px; }
+    .info-panel.shop-panel { background: #fbf9fc; border-color: #f0e3ec; }
+    .info-panel h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--navy); display: flex; align-items: center; gap: 6px; }
+    .info-panel.shop-panel h4 { color: #8f3558; }
+    .info-panel ul { margin: 0; padding-left: 18px; font-size: 13.8px; color: #3d4a61; }
+    .info-panel li { margin: 5px 0; }
+    .info-panel strong { color: #1d2f54; }
+
+    .trip-footer {
+      margin-top: 15px; padding-top: 13px; border-top: 1px dashed var(--border);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 13.5px;
+    }
+    .cost-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+    .cost-chip { background: var(--navy-soft); color: var(--navy); font-weight: 750; padding: 4px 11px; border-radius: 99px; font-size: 13px; }
+    .cost-chip.total { background: var(--navy); color: #fff; }
+
+    /* Checklist (Tab 2) */
+    .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+    .filter-bar { display: flex; gap: 6px; flex-wrap: wrap; }
+    .filter-btn {
+      border: 1px solid var(--border); background: #fff; color: #526077;
+      padding: 6px 13px; border-radius: 99px; font-size: 13px; font-weight: 700;
+    }
+    .filter-btn.active { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .progress-wrap { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; color: var(--navy); }
+    .progress-bar { width: 130px; height: 8px; background: #dfe6f2; border-radius: 99px; overflow: hidden; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, #2b59a2, #1d7858); width: 0%; transition: width .25s; }
+    .reset-btn { border: 1px solid var(--border); background: #fff; color: var(--muted); padding: 5px 11px; border-radius: 8px; font-size: 12px; font-weight: 600; }
+    .reset-btn:hover { color: var(--red); border-color: #eebcb8; }
+
+    .month-block { margin-bottom: 22px; }
+    .month-head {
+      display: flex; align-items: center; gap: 10px; margin-bottom: 10px;
+      padding-left: 4px;
+    }
+    .month-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--navy); flex: none; }
+    .month-head h3 { margin: 0; font-size: 18px; color: var(--navy-dark); }
+    .month-head span { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+
+    .todo-list { display: flex; flex-direction: column; gap: 10px; }
+    .todo-item {
+      display: flex; align-items: flex-start; gap: 13px; background: #fff;
+      border: 1.5px solid var(--border); border-radius: 16px; padding: 14px 17px;
+      cursor: pointer; transition: border-color .15s, background .15s;
+    }
+    .todo-item:hover { border-color: #b7c6e3; }
+    .todo-item input[type="checkbox"] { width: 19px; height: 19px; accent-color: var(--navy); margin-top: 3px; flex: none; cursor: pointer; }
+    .todo-content { flex: 1; min-width: 0; }
+    .todo-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .todo-content strong { font-size: 15.5px; color: var(--text); }
+    .todo-content p { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+    .todo-item.done { background: #f8fafd; opacity: .66; border-color: #e6ebf4; }
+    .todo-item.done strong { text-decoration: line-through; color: #6e7b90; }
+
+    /* Cost Breakdown (Tab 3) */
+    .mode-switch {
+      display: inline-flex; background: #e8eef8; padding: 4px; border-radius: 12px; gap: 4px;
+    }
+    .mode-btn {
+      border: 0; background: transparent; color: #4f5e76; padding: 7px 14px;
+      border-radius: 9px; font-size: 13px; font-weight: 700;
+    }
+    .mode-btn.active { background: #fff; color: var(--navy); box-shadow: 0 2px 7px rgba(24,39,71,.09); }
+
+    .table-card { background: #fff; border: 1px solid var(--border); border-radius: 20px; overflow: hidden; margin-bottom: 20px; }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 720px; }
+    th { background: #f3f6fc; color: var(--navy); font-weight: 750; text-align: left; padding: 13px 16px; border-bottom: 1px solid var(--border); font-size: 13px; }
+    td { padding: 14px 16px; border-bottom: 1px solid #eef1f7; vertical-align: top; }
+    tr:last-child td { border-bottom: 0; }
+    tr.sum-row td { background: var(--navy); color: #fff; font-weight: 750; font-size: 14.5px; }
+    tr.sum-row td small { color: rgba(255,255,255,.78); font-weight: 500; }
+    .price-strong { font-weight: 800; color: var(--navy); white-space: nowrap; }
+    tr.sum-row .price-strong { color: #ffdf9a; font-size: 16px; }
+
+    .compare-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
+    .cmp-card { background: #fff; border: 1.5px solid var(--border); border-radius: 18px; padding: 18px; }
+    .cmp-card.rec { border-color: var(--navy); background: linear-gradient(180deg, #f6f9ff 0%, #ffffff 45%); }
+    .cmp-card h4 { margin: 4px 0 6px; font-size: 16.5px; }
+    .cmp-price { font-size: 21px; font-weight: 800; color: var(--navy); margin: 8px 0; }
+    .cmp-card p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+
+    /* Tips & Visa (Tab 4) */
+    .tips-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .tip-card { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 20px 22px; }
+    .tip-card.highlight { background: #fff9fb; border-color: #f0cad7; }
+    .tip-card h3 { margin: 0 0 10px; font-size: 17px; color: var(--navy-dark); }
+    .tip-card ul { margin: 0; padding-left: 18px; font-size: 13.8px; color: #404e66; }
+    .tip-card li { margin: 6px 0; }
+
+    @media (max-width: 820px) {
+      .quick-facts { grid-template-columns: repeat(2, 1fr); }
+      .trip-cols, .compare-grid, .tips-grid { grid-template-columns: 1fr; }
+      .hero { padding: 26px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">J</div>
+        <div>
+          <div>Joey · 2027 全年出境旅行总规划</div>
+          <div style="font-size:12px;color:var(--muted);font-weight:500;">杭州出发 · 看景 × 购物节高性价比定制版</div>
+        </div>
+      </div>
+      <div class="top-pills">
+        <span class="pill pill-green">🇰🇷 韩国 10 年多次签已备 ✅</span>
+        <span class="pill pill-rose">共请 8 天假 · 玩足 18 天</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">2027 MASTER TRAVEL CALENDAR · HANGZHOU BASE</div>
+      <h1>意 · 韩 · 日 三站黄金排期</h1>
+      <p class="hero-desc">
+        避开春节与日韩关店潮，把全年预算精准投在「欧洲长日照花季奥莱 + 首尔初秋大促 + 京都巅峰红叶黑五」。三趟购物季按春夏 ➔ 早秋 ➔ 严冬完美接力，全年现金流均匀无压力。
+      </p>
+      <div class="hero-route">
+        <div class="route-stop">🇮🇹 <strong>5.1–5.9 意大利</strong> <small>(五一请3休9)</small></div>
+        <span class="route-arrow">➔</span>
+        <div class="route-stop">🇰🇷 <strong>9.2–9.5 首尔</strong> <small>(9月大促请2休4/5)</small></div>
+        <span class="route-arrow">➔</span>
+        <div class="route-stop">🇯🇵 <strong>11.25–11.29 京都+大阪</strong> <small>(红叶&黑五请3休5)</small></div>
+      </div>
+    </section>
+
+    <section class="quick-facts">
+      <div class="fact-card">
+        <span>全年出境排期</span>
+        <strong>3 趟王牌国家</strong>
+        <small>每隔 3–4 个月出行一次</small>
+      </div>
+      <div class="fact-card">
+        <span>年假总消耗</span>
+        <strong>8 天年假</strong>
+        <small>五一 3 天 + 9月初 2 天 + 11月底 3 天</small>
+      </div>
+      <div class="fact-card">
+        <span>全年机酒固定预算</span>
+        <strong id="hero-budget">¥1.52万–2.14万</strong>
+        <small id="hero-budget-sub">2人同行人均（共14晚四星+含税机票）</small>
+      </div>
+      <div class="fact-card">
+        <span>签证准备进度</span>
+        <strong>韩签已免办 🎉</strong>
+        <small>仅需 2月办意签 + 10月核对日签</small>
+      </div>
+    </section>
+
+    <nav class="main-tabs" aria-label="主导航">
+      <button class="main-tab active" data-tab="overview">🗺️ 三站行程 & 必买清单</button>
+      <button class="main-tab" data-tab="timeline">✅ 月度执行清单 <span class="tab-count" id="todo-badge">0/18</span></button>
+      <button class="main-tab" data-tab="budget">💰 机酒成本拆分账单</button>
+      <button class="main-tab" data-tab="visa">💳 神卡渠道 & 退税抄底秘籍</button>
+    </nav>
+
+    <!-- TAB 1: OVERVIEW -->
+    <section class="view active" id="view-overview">
+      <div class="section-head">
+        <div>
+          <div class="sec-eyebrow">THREE SIGNATURE TRIPS</div>
+          <h2>2027 全年三站「景色 × 高性价比购物」详情</h2>
+        </div>
+        <p>三站按季节分工采购：5月买大牌包表与反季羊绒大衣 ➔ 9月买早秋风衣卫衣与韩妆 ➔ 11月底黑五买过冬户外羽绒与日系护肤。</p>
+      </div>
+
+      <div class="trip-grid">
+        <!-- Station 1: Italy -->
+        <article class="trip-card">
+          <div class="trip-head">
+            <div>
+              <div class="trip-step">STATION 01 · 五一长线王牌</div>
+              <h3 class="trip-title">🇮🇹 意大利（罗马 + 佛罗伦萨 + 米兰）</h3>
+              <p class="trip-sub">2027.05.01（周六）– 05.09（周日）｜9天7晚｜请 5/6、5/7、5/8（调休班）共 3 天假</p>
+            </div>
+            <div class="badge-row">
+              <span class="badge b-amber">☀️ 20:30日落·每天多玩2h</span>
+              <span class="badge b-green">🛍️ 原产地+奥莱+12%~15.5%退税</span>
+              <span class="badge b-navy">开口程不走回头路</span>
+            </div>
+          </div>
+          <div class="trip-cols">
+            <div class="info-panel">
+              <h4>🏛️ 当地核心景色（22°C 地中海花季）</h4>
+              <ul>
+                <li><strong>罗马 & 梵蒂冈（3晚）</strong>：斗兽场、特莱维许愿池、万神殿、圣彼得大教堂与梵蒂冈博物馆。</li>
+                <li><strong>佛罗伦萨 & 托斯卡纳（2晚）</strong>：圣母百花大教堂、米开朗基罗广场金色晚霞（可顺游比萨或五渔村蔚蓝海岸）。</li>
+                <li><strong>米兰（2晚）</strong>：米兰大教堂登顶、埃马努埃莱二世拱廊街拍。</li>
+              </ul>
+            </div>
+            <div class="info-panel shop-panel">
+              <h4>💎 高性价比必买品牌 & 商品（省 35%–65%）</h4>
+              <ul>
+                <li><strong>Max Mara 剪标店 Intrend</strong>：全年约国内 <strong>2.5–3 折</strong>（¥3,000–5,000 拿下经典羊绒/羊毛大衣，5月反季尺码极全）。</li>
+                <li><strong>佛罗伦萨 The Mall 顶奢奥莱</strong>：Gucci、Prada、Miu Miu、BV、圣罗兰、Loro Piana 折后再退税约国内 <strong>3.5–5 折</strong>。</li>
+                <li><strong>专柜硬通货 & 本土香氛</strong>：LV、Celine、Loewe、Moncler 退税后稳定国内 <strong>6–7 折</strong>；佛罗伦萨百年修道院药妆 <strong>SMN</strong>、帕尔玛之水。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="trip-footer">
+            <span style="color:var(--muted);">✈️ 建议航线：杭州萧山一程联程（罗马进、米兰出），或高铁 1h 赴浦东直飞</span>
+            <div class="cost-tags">
+              <span class="cost-chip">机票 ¥5,500–7,200</span>
+              <span class="cost-chip">7晚四星酒店人均 ¥3,850–5,600</span>
+              <span class="cost-chip total">机酒合计 ¥9,350–12,800/人</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Station 2: Seoul -->
+        <article class="trip-card">
+          <div class="trip-head">
+            <div>
+              <div class="trip-step">STATION 02 · 初秋美妆&秋装扫货档</div>
+              <h3 class="trip-title">🇰🇷 韩国 · 首尔</h3>
+              <p class="trip-sub">2027.09.02（周四）– 09.05（周日）｜4天3晚（请 2 天假）｜*想玩5天可多请 9/6 周一休至 9.6*</p>
+            </div>
+            <div class="badge-row">
+              <span class="badge b-green">🛂 已有10年多次签·免办签</span>
+              <span class="badge b-rose">🔥 Olive Young 9月秋季大促</span>
+              <span class="badge b-navy">✈️ 萧山直飞 2h 淡季地板价</span>
+            </div>
+          </div>
+          <div class="trip-cols">
+            <div class="info-panel">
+              <h4>🌇 当地核心景色（20°C–25°C 初秋晴空）</h4>
+              <ul>
+                <li><strong>汉江与城市夜景</strong>：已出梅雨季，傍晚盘浦汉江公园吹风看喷泉、南山 N 首尔塔全景夜景。</li>
+                <li><strong>人文与时髦街区漫步</strong>：景福宫、北村韩屋村/三清洞初秋街拍；圣水洞工业风咖啡馆与首尔林绿荫散步。</li>
+                <li><strong>变美顺路排期</strong>：清潭洞明星沙龙做造型 + 江南皮肤科光电保养（紫外线转弱易恢复）。</li>
+              </ul>
+            </div>
+            <div class="info-panel shop-panel">
+              <h4>🛍️ 高性价比必买品牌 & 商品（省 35%–55%）</h4>
+              <ul>
+                <li><strong>Olive Young 9月大促（올영세일）</strong>：通常 8月底–9月首周连促 7 天，最高 3 折 + 大量 1+1 限定套组，满 ₩15,000 现场立退税。</li>
+                <li><strong>韩系早秋装 & 买手店</strong>：圣水洞/汉南洞 <strong>ADER error、Matin Kim、Mardi、emis、Gentle Monster</strong>（早秋风衣/西装/卫衣最好买）。</li>
+                <li><strong>户外限定 & 市区高性价比奥莱</strong>：现代百货买当季 <strong>北面白标</strong>；想淘 3–6 折断码北面/可隆/MLB/运动鞋，地铁直达 <strong>加山数码园区奥莱（Mario+现代加山）</strong> 或 <strong>东大门现代城市奥莱</strong>（营业至21:00）。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="trip-footer">
+            <span style="color:var(--muted);">🏨 建议连住：明洞 / 乙支路入口四星（2号线直达圣水/江南，6015大巴直达仁川）</span>
+            <div class="cost-tags">
+              <span class="cost-chip">机票 ¥1,200–1,800</span>
+              <span class="cost-chip">3–4晚酒店人均 ¥950–1,800</span>
+              <span class="cost-chip total">机酒合计 ¥2,150–3,600/人</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Station 3: Japan Kansai -->
+        <article class="trip-card">
+          <div class="trip-head">
+            <div>
+              <div class="trip-step">STATION 03 · 年度收官王牌（红叶 × 黑五）</div>
+              <h3 class="trip-title">🇯🇵 日本 · 关西（京都看景 + 大阪扫货）</h3>
+              <p class="trip-sub">2027.11.25（周四）– 11.29（周一）｜5天4晚｜请 11/25、11/26、11/29 共 3 天假（11/26 即黑五正日子）</p>
+            </div>
+            <div class="badge-row">
+              <span class="badge b-rose">🍁 京都红叶全盛期</span>
+              <span class="badge b-purple">🏷️ 11.26 Black Friday 黑五折上折</span>
+              <span class="badge b-green">✈️ 萧山直飞大阪 2.5h</span>
+            </div>
+          </div>
+          <div class="trip-cols">
+            <div class="info-panel">
+              <h4>🍁 当地核心景色（古都红叶天花板）</h4>
+              <ul>
+                <li><strong>京都红叶名所（白天电车30分钟往返）</strong>：清水寺悬空舞台枫海、东福寺通天桥、岚山渡月桥与嵯峨野观光小火车、永观堂夜枫。</li>
+                <li><strong>奈良 / 宇治（可选半日）</strong>：奈良公园银杏红叶下喂小鹿，或宇治川畔喝抹茶。</li>
+                <li><strong>大阪都市霓虹</strong>：道顿堀心斋桥夜游、梅田蓝天大厦空中庭园俯瞰关西夜景。</li>
+              </ul>
+            </div>
+            <div class="info-panel shop-panel">
+              <h4>🧥 高性价比必买品牌 & 商品（10%免税+95折券+黑五）</h4>
+              <ul>
+                <li><strong>过冬户外神牌（省 35%–50%）</strong>：<strong>Montbell</strong>（羽绒/冲锋衣仅国内半价）、<strong>北面紫标</strong>（日本独占）、<strong>始祖鸟 / Patagonia / Snow Peak</strong>、鬼冢虎日本製 / Salomon。</li>
+                <li><strong>日系潮牌 & 中古奢品</strong>：<strong>三宅一生 BAO BAO / Pleats Please</strong>（约国内 5.5–6.5 折）、Human Made、CDG、大阪 <strong>Orange Street</strong> 潮牌街与心斋桥中古包表。</li>
+                <li><strong>临空城奥特莱斯（关西机场前1站·黑五10天大促）</strong>：回程飞杭州前顺路逛 3–4h 零绕路！扫 <strong>Snow Peak / 北面 / Nike / NB / 拉夫劳伦 / BEAMS 等日系买手店 3–5 折</strong> + 外国人95折券 + 免税。</li>
+                <li><strong>日系贵妇美妆 & 家电</strong>：梅田阪急/大丸买 <strong>SK-II、CPB、黛珂、POLA</strong>（约国内 5.5 折），BicCamera 黑五买松下吹风机/美容仪。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="trip-footer">
+            <span style="color:var(--muted);">💡 省钱铁律：全程连住大阪梅田/心斋桥（JR新快速29分钟到京都），比住京都红叶季酒店省一半！</span>
+            <div class="cost-tags">
+              <span class="cost-chip">机票 ¥1,800–2,600</span>
+              <span class="cost-chip">4晚四星酒店人均 ¥1,600–2,400</span>
+              <span class="cost-chip total">机酒合计 ¥3,400–5,000/人</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 2: TIMELINE CHECKLIST -->
+    <section class="view" id="view-timeline">
+      <div class="section-head">
+        <div>
+          <div class="sec-eyebrow">ACTIONABLE TO-DO TIMELINE</div>
+          <h2>2027 月度关键节点执行清单（已适配你的10年韩签）</h2>
+        </div>
+        <p>点击任意条目即可打勾，进度自动保存在本地浏览器中，随时打开核对。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">全部节点</button>
+          <button class="filter-btn" data-filter="it">🇮🇹 意大利筹备</button>
+          <button class="filter-btn" data-filter="kr">🇰🇷 首尔筹备</button>
+          <button class="filter-btn" data-filter="jp">🇯🇵 日本筹备</button>
+        </div>
+        <div class="progress-wrap">
+          <span id="progress-text">已完成 0 / 18</span>
+          <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+          <button class="reset-btn" id="reset-todos" type="button">重置勾选</button>
+        </div>
+      </div>
+
+      <div id="todo-container"></div>
+    </section>
+
+    <!-- TAB 3: BUDGET BREAKDOWN -->
+    <section class="view" id="view-budget">
+      <div class="section-head">
+        <div>
+          <div class="sec-eyebrow">FLIGHT & HOTEL BREAKDOWN</div>
+          <h2>三站机票 & 酒店固定支出拆分账单</h2>
+        </div>
+        <div class="mode-switch" role="group" aria-label="住宿分摊模式">
+          <button class="mode-btn active" data-mode="duo" type="button">👥 2人同行平摊房费（默认）</button>
+          <button class="mode-btn" data-mode="solo" type="button">👤 1人独住整间房</button>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>站次 & 出行日期</th>
+                <th>往返含税机票 / 人<br><small style="font-weight:500;color:var(--muted);">含20–23kg托运行李额</small></th>
+                <th>住宿晚数 & 整间单晚均价<br><small style="font-weight:500;color:var(--muted);">核心商圈四星/精品酒店</small></th>
+                <th id="th-hotel-mode">酒店成本 / 人（2人平摊）</th>
+                <th>单站机酒合计 / 人</th>
+              </tr>
+            </thead>
+            <tbody id="budget-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-top:28px;">
+        <div>
+          <div class="sec-eyebrow">PLAN COMPARISON</div>
+          <h2>微调方案成本横向参照（按2人同行人均）</h2>
+        </div>
+      </div>
+      <div class="compare-grid">
+        <div class="cmp-card rec">
+          <span class="badge b-navy">🌟 当前锁定方案（最省钱均匀）</span>
+          <h4>5月意 + 9月初韩 + 11月底日</h4>
+          <div class="cmp-price">¥15,150 – ¥21,400</div>
+          <p><strong>机票总计</strong>：¥8,500–11,600｜<strong>酒店总计</strong>：¥6,650–9,800（14–15晚）</p>
+          <p>请假 8 天（若首尔玩4天仅请7–8天）。全年每隔3–4个月出行一次，避开国庆高价机票，还多了 Olive Young 9月大促。</p>
+        </div>
+        <div class="cmp-card">
+          <span class="badge b-green">最少请假备选</span>
+          <h4>5月意 + 10月国庆韩 + 11月底日</h4>
+          <div class="cmp-price">¥16,850 – ¥23,500</div>
+          <p><strong>机票总计</strong>：¥9,800–13,200｜<strong>酒店总计</strong>：¥7,050–10,300（15晚）</p>
+          <p>全年仅请 <strong>6 天假</strong>（国庆 `10.1–10.5` 去首尔0请假），代价是国庆首尔机票贵约 ¥1,200 且无 OY 大促。</p>
+        </div>
+        <div class="cmp-card">
+          <span class="badge b-rose">春樱+秋叶备选</span>
+          <h4>4月清明韩 + 10月国庆意 + 11月底日</h4>
+          <div class="cmp-price">¥16,700 – ¥23,500</div>
+          <p><strong>机票总计</strong>：¥9,300–12,700｜<strong>酒店总计</strong>：¥7,400–10,800（16晚）</p>
+          <p>请假 7 天。能看 4 月首尔樱花，但 10 月欧洲与 11 月日本连飞，下半年刷卡账单较集中。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: VISA & SHOPPING TIPS -->
+    <section class="view" id="view-visa">
+      <div class="section-head">
+        <div>
+          <div class="sec-eyebrow">YOUR WALLET · OUTLETS · TAX REFUND</div>
+          <h2>你的手头神卡最优刷法、日韩意奥莱 & 退税抄底秘籍</h2>
+        </div>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip-card highlight">
+          <h3>💳 你手头的卡已是顶配（无需新办！）· 最优刷卡分工</h3>
+          <ul>
+            <li><strong>第 1 顺位（冲返现+做担保）👉 工行星座 Visa 单标卡</strong>：免 1.5% 货转费！行前在工行 App 报名<strong>「境外 1% 笔笔返现（无上限）+ 爱购全球阶梯返现（最高10%）」</strong>。<strong>意大利酒店押金、机场退税担保、大牌首波消费</strong>全刷它先把返现拿满！</li>
+            <li><strong>第 2 顺位（逢低锁汇+0损耗日常拍卡+免费取现）👉 香港汇丰「蓝狮子」万事达扣账卡</strong>：平时看欧元(EUR)、日元(JPY)跌了就在 HSBC HK App 分批换好锁汇！在意、日刷蓝狮子（绑 Apple Pay 拍手机）直接 1:1 扣外币子账户，<strong>0 手续费 + 0.4% 无上限回赠</strong>；在韩国刷韩元直接扣港币户同样 <strong>0 手续费 + 0.4% 回赠</strong>！当地缺零钱直接找银行 ATM 取现免汇丰侧手续费。<em>（红狮子银联卡放家里不用带出国）</em></li>
+            <li><strong>第 3 顺位（备用取现+商户礼遇）👉 香港中银卡 & 工行星座银联</strong>：建议在 BOCHK App 免费申领一张<strong>「中银万事达扣账卡」</strong>做蓝狮子双备份（去大阪门真三井奥莱凭中银卡还能领 2 张 500 日元券）；工行银联绑<strong>云闪付领「优计划」</strong>在日韩百货/免税店薅满减。</li>
+            <li><strong>⚠️ 必做开关 & 防 DCC</strong>：出发前在 HSBC HK 和 BOCHK App 开启<strong>「海外交易 & 海外 ATM 提款限额开关」</strong>；刷卡遇问“刷人民币/港币还是当地货币”，<strong>100% 选当地货币(EUR/KRW/JPY)</strong>！</li>
+          </ul>
+        </div>
+
+        <div class="tip-card highlight">
+          <h3>🏷️ 日韩高性价比奥莱指南（主攻户外·美式·本土买手店）</h3>
+          <ul>
+            <li><strong>大阪必逛 TOP 1：临空城奥莱（Rinku，关西机场前 1 站电车 5 分钟！）</strong>：排在 <code>11.29</code> 回杭前顺路逛 3.5h 零绕路，正面撞上<strong>官方黑五 10 天大促</strong>！抄底 <strong>Snow Peak、北面、始祖鸟奥莱店、Nike/NB/Salomon、拉夫劳伦（国内3–4折）、日系四大买手店（BEAMS / UA / Ships / UR 秋冬大衣 3–5 折）</strong>。（下雨备选市区20分钟车程的<strong>门真三井奥莱+Montbell</strong>）。</li>
+            <li><strong>首尔地铁直达 2 家（不跑远郊）</strong>：① <strong>加山数码园区奥莱群（Mario+现代加山，1/7号线直达）</strong>：本地人扫 4–6 折断码<strong>北面、可隆、Discovery、MLB、NB</strong> 圣地；② <strong>东大门现代城市奥莱（明洞2站路，营业至21:00）</strong>：不占白天时间，吃完晚饭散步去淘鞋服。</li>
+            <li><strong>进门第一铁律</strong>：进日韩奥莱先别买，拿护照去 <strong>Information 客服中心</strong> 免费领<strong>「外国游客专属 9–95 折优惠券册」</strong>，折上再折最后再办免税！</li>
+          </ul>
+        </div>
+
+        <div class="tip-card">
+          <h3>✈️ 机票 & 酒店「最低价预订渠道」铁律</h3>
+          <ul>
+            <li><strong>机票：比价网看日历 + 航司官网锁票</strong>：用 Google Flights / 天巡无痕比价，看到好价去航司官网/小程序出票（退改最稳）。意大利务必切<strong>「多程/缺口程」</strong>搜 <code>杭州➔罗马 + 米兰➔杭州</code>，票价等同往返且省掉折返高铁钱！</li>
+            <li><strong>欧洲酒店</strong>：<strong>Booking（Genius Lv2/3 享85折+早餐）</strong> 与 <strong>携程海外酒店</strong> 双开对比，先锁「免费取消」，临行前 2–3 周再刷一次看有无降价重订。</li>
+            <li><strong>日韩酒店隐藏入口</strong>：订大阪/首尔酒店必多看一眼 <strong>Agoda</strong>——从支付宝或 Visa 持卡人专属活动页进 Agoda，常有额外 <strong>88折–92折</strong> 折上折。</li>
+          </ul>
+        </div>
+
+        <div class="tip-card">
+          <h3>🇮🇹 意大利：重奢奥莱 9 折 VIP 券 + 15.5% 顶格退税</h3>
+          <ul>
+            <li><strong>买重奢认准意大利</strong>：欧系顶奢（Gucci/Prada/BV/Loro Piana）只在意大利 <strong>佛罗伦萨 The Mall / 米兰 Serravalle 奥莱</strong> 买（日韩奥莱重奢有进口税不划算）；行前用 Visa/银联白金权益领邀请码去客服中心换 <strong>额外 9 折 VIP 卡</strong>，羊绒大衣必逛 <strong>Max Mara 剪标店 Intrend（国内2.5–3折）</strong>。</li>
+            <li><strong>拼单冲 15.5% 阶梯退税</strong>：满 <strong>€70</strong> 起退（约11.5%），同店和同伴凑满 €1,000–€3,000+ 开一张单，退税率飙至 <strong>13.5%–15.5%</strong>！</li>
+            <li><strong>退税别拿现金</strong>：米兰机场核验后<strong>选退回工行星座 Visa 卡或支付宝</strong>（拿欧元现金扣高额手续费白亏 3%–5%）。</li>
+          </ul>
+        </div>
+
+        <div class="tip-card">
+          <h3>🇰🇷 首尔：市区免税店「金卡+散客返点」& 10年签提醒</h3>
+          <ul>
+            <li><strong>免税店隐藏返点（大牌护肤做到国内 3.5–5 折！）</strong>：买雅诗兰黛/海蓝之谜/兰蔻，出发前2–3天找靠谱返点平台（漫韩网/韩客圈等），明洞新世界/乐天现场免费办 <strong>金卡（先打85–95折）+ 报团号（回国再返 15%–30%+）</strong>。<em>⚠️切忌买淘宝送金卡的接送机，会被暗挂团抢返点！</em>（懒人可提前2周下新世界/乐天免税店中文App攒积分线上下单机场提货）。</li>
+            <li><strong>🛂 10年韩签必看</strong>：① 2月杭州办意签时附上<strong>10年韩签+去年东京记录复印件</strong>强力加分；② 每次飞韩国前 <strong>72h 内</strong>在 <code>www.e-arrivalcard.go.kr</code> 免费填电子入境卡；换过新护照先去 <code>www.visa.go.kr</code> 变更护照号。</li>
+          </ul>
+        </div>
+
+        <div class="tip-card">
+          <h3>🇯🇵 日本关西：百货 93/95 折神券 + 药妆双券叠加</h3>
+          <ul>
+            <li><strong>百货先领券再买</strong>：梅田阪急 / 大丸心斋桥进门先凭护照领 <strong>5% 外国人券</strong>；出发前刷<strong>大众点评 / 支付宝出境页</strong>，常有百货 <strong>93 折或满减加码券</strong>，叠加 10% 免税 + 11.26 黑五套装。</li>
+            <li><strong>药妆 & 电器城双券</strong>：松本清 / 尚都乐客 / BicCamera 结账前出示外国人专属条码券，享 <strong>10% 免税 + 额外 3%–7% 立减</strong>（合计约 83–87 折）。</li>
+            <li><strong>Montbell 刷工行星座 Visa / 蓝狮子</strong>：Montbell 直营店大多不免税，但含税原价已是国内半价，直接刷工行星座 Visa 拿返现或拍蓝狮子扣低汇日元最香。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // 1. Tab Switching
+    const tabs = document.querySelectorAll('.main-tab');
+    const views = document.querySelectorAll('.view');
+    tabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        views.forEach(v => v.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('view-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // 2. Monthly To-Do Data (Tailored with Joey's 10-year Korea Visa!)
+    const TODOS = [
+      {
+        month: '2027年 1月中下旬',
+        sub: '筹备五一意大利 · 最关键启动月',
+        items: [
+          { id: 'it-1', tag: 'it', tagLabel: '🇮🇹 意大利', title: '核对护照有效期 & 开始自然留存工资卡流水', desc: '确认护照有效期在 2027.11.15 以后；从 1 月发薪起在工资卡自然留存 ¥3万–5万+ 活期余额（忌递签前临时大额转入）。' },
+          { id: 'it-2', tag: 'it', tagLabel: '🇮🇹 意大利', title: '先锁「可免费取消」的意大利 7 晚四星酒店', desc: 'Booking / 携程先锁罗马(3晚) + 佛罗伦萨(2晚) + 米兰(2晚)可免费取消酒店，锁定早鸟价并直接导出英文预订单供签证用。' },
+          { id: 'it-3', tag: 'it', tagLabel: '🇮🇹 意大利', title: '上 VFS 官网预约 2 月下旬杭州意大利签证中心号', desc: '春节（2.5–2.13）领馆放假，提前约好 2月18日–2月26日 之间去杭州环翼城签证中心递签录指纹的号。' },
+          { id: 'it-4', tag: 'it', tagLabel: '🇮🇹 意大利', title: '蹲五一开口程往返机票好价（罗马进、米兰出）', desc: '关注 5.1 出发、5.8/5.9 返杭的联程或浦东直飞开口票，看到含税 ¥5,500–¥6,200（或含拒签全退险）即可锁票。' }
+        ]
+      },
+      {
+        month: '2027年 2月下旬（春节复工后第1–2周）',
+        sub: '意大利递签 + 抢意铁4折早鸟票',
+        items: [
+          { id: 'it-5', tag: 'it', tagLabel: '🇮🇹 意大利', title: '去杭州签证中心递签录指纹（附上你的10年韩签复印件！）', desc: '带齐英文在职证明+营业执照复印件、3–6个月流水、机酒预订单、3万欧申根险，并附上韩国10年多次签与去年东京出入境记录加分。' },
+          { id: 'it-6', tag: 'it', tagLabel: '🇮🇹 意大利', title: '出签后买意铁（Trenitalia / Italo）城际高铁早鸟票', desc: '提前 2 个月买「罗马 ➔ 佛罗伦萨 ➔ 米兰」Super Economy 早鸟票仅 €15–€25/段（比临期省一半）。' },
+          { id: 'it-7', tag: 'it', tagLabel: '🇮🇹 意大利', title: '设闹钟抢梵蒂冈博物馆 & 罗马斗兽场官网门票', desc: '梵蒂冈博物馆提前 60 天放票（约 3 月初抢），罗马斗兽场提前 30 天放票（约 4 月初抢）。' }
+        ]
+      },
+      {
+        month: '2027年 4月下旬',
+        sub: '五一意大利行前 1 周准备',
+        items: [
+          { id: 'it-8', tag: 'it', tagLabel: '🇮🇹 意大利', title: '报名工行星座 Visa 境外返现 + 开启汇丰蓝狮子海外交易/取现开关', desc: '工行 App 报名「1%无上限+爱购全球返现」；HSBC HK App 逢低换好欧元并开启蓝狮子海外消费与ATM提款限额，订好 The Mall 大巴，5.1 出发！' }
+        ]
+      },
+      {
+        month: '2027年 7月中旬',
+        sub: '锁 9 月首尔白菜机酒（免办韩签！）+ 提前抢锁 11 月底大阪酒店',
+        items: [
+          { id: 'kr-1', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '核对韩国 10 年多次签状态 & 锁萧山直飞首尔特价机票', desc: '你已有 10 年韩签无需办签！若换过新护照记得在 visa.go.kr 更新护照号；看到 9.2–9.5 萧山直飞仁川往返 ¥1,200–1,600 直接出票。' },
+          { id: 'kr-2', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '预订首尔明洞 / 乙支路入口四星酒店（3晚或4晚）', desc: '9月初属暑期后淡季，¥600–850/晚即可订到 L7 明洞 / Nine Tree / Four Points 等核心地铁口酒店。' },
+          { id: 'jp-1', tag: 'jp', tagLabel: '🇯🇵 日本', title: '⚠️ 提前 4 个月先锁 11.25–11.29 大阪梅田/心斋桥可取消酒店', desc: '11月底是关西红叶第一旺季！趁 7 月底平台未涨价先锁好大阪梅田/心斋桥四星（¥800–1,000/晚），比 10 月订立省 ¥1,000+。' }
+        ]
+      },
+      {
+        month: '2027年 8月中下旬',
+        sub: '首尔出发前 2–3 周（预约变美 + 卡点 9 月大促）',
+        items: [
+          { id: 'kr-3', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '预约清潭洞发廊 / 江南皮肤科 & 盯 Olive Young 9月大促海报', desc: 'Olive Young 秋季大促通常 8月底或 9月1日开启连促7天，提前列好必囤清单，并领好新世界/乐天免税店金卡返点。' },
+          { id: 'kr-4', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '出发前 72 小时内免费填报韩国电子入境卡（e-Arrival Card）', desc: '8月30日后登录官网 www.e-arrivalcard.go.kr 免费填报保存二维码（10年签每次入境也需填报），9.2 丝滑飞首尔！' }
+        ]
+      },
+      {
+        month: '2027年 9月下旬 – 10月下旬',
+        sub: '筹备 11 月底日本关西红叶 & 黑五收官行',
+        items: [
+          { id: 'jp-2', tag: 'jp', tagLabel: '🇯🇵 日本', title: '9月底–10月初锁杭州萧山直飞大阪关西往返机票', desc: '11.25–11.29 非国内法定假，蹲萧山直飞关西含税 ¥1,800–¥2,300 好价果断锁票。' },
+          { id: 'jp-3', tag: 'jp', tagLabel: '🇯🇵 日本', title: '10月中旬办理/核对日本签证', desc: '若去年 12 月东京办的是单次签，10月中旬找旅行社办新单次电子签（约 ¥220，一周出）或顺手升级三年多次签。' },
+          { id: 'jp-4', tag: 'jp', tagLabel: '🇯🇵 日本', title: '10月25日前后抢京都岚山嵯峨野观光小火车票', desc: '红叶季岚山小火车提前整整 1 个月官网放票，设好闹钟准点抢。' }
+        ]
+      },
+      {
+        month: '2027年 11月中旬',
+        sub: '日本出发前 1 周准备',
+        items: [
+          { id: 'jp-5', tag: 'jp', tagLabel: '🇯🇵 日本', title: '填好 Visit Japan Web & 给手机 Suica 西瓜卡充值', desc: '生成入境与免税二维码，确认 Apple Wallet 西瓜卡余额充足。' },
+          { id: 'jp-6', tag: 'jp', tagLabel: '🇯🇵 日本', title: '锁梅田百货黑五清单 + 汇丰蓝狮子逢低换日元 + 回程排入临空城奥莱', desc: '11.25–28 逛京都红叶与大阪百货/Montbell，11.29 回程飞杭州前留 3.5h 顺路扫关西机场前1站的「临空城奥莱」黑五大促！' }
+        ]
+      }
+    ];
+
+    const STORAGE_KEY = 'joey_2027_travel_todos_v1';
+    let savedState = {};
+    try { savedState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+    let currentFilter = 'all';
+
+    function renderTodos() {
+      const container = document.getElementById('todo-container');
+      container.innerHTML = '';
+      let totalCount = 0;
+      let doneCount = 0;
+
+      TODOS.forEach(group => {
+        const visibleItems = group.items.filter(it => currentFilter === 'all' || it.tag === currentFilter);
+        group.items.forEach(it => {
+          totalCount++;
+          if (savedState[it.id]) doneCount++;
+        });
+        if (!visibleItems.length) return;
+
+        const block = document.createElement('div');
+        block.className = 'month-block';
+        block.innerHTML = `
+          <div class="month-head">
+            <span class="month-dot"></span>
+            <h3>${group.month}</h3>
+            <span>${group.sub}</span>
+          </div>
+          <div class="todo-list"></div>
+        `;
+        const listEl = block.querySelector('.todo-list');
+
+        visibleItems.forEach(it => {
+          const isDone = !!savedState[it.id];
+          const badgeClass = it.tag === 'it' ? 'b-amber' : (it.tag === 'kr' ? 'b-green' : 'b-rose');
+          const itemEl = document.createElement('label');
+          itemEl.className = 'todo-item' + (isDone ? ' done' : '');
+          itemEl.innerHTML = `
+            <input type="checkbox" ${isDone ? 'checked' : ''} data-id="${it.id}">
+            <div class="todo-content">
+              <div class="todo-top">
+                <strong>${it.title}</strong>
+                <span class="badge ${badgeClass}">${it.tagLabel}</span>
+              </div>
+              <p>${it.desc}</p>
+            </div>
+          `;
+          itemEl.querySelector('input').addEventListener('change', (e) => {
+            savedState[it.id] = e.target.checked;
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(savedState)); } catch (err) {}
+            renderTodos();
+          });
+          listEl.appendChild(itemEl);
+        });
+        container.appendChild(block);
+      });
+
+      const pct = totalCount ? Math.round((doneCount / totalCount) * 100) : 0;
+      document.getElementById('progress-text').textContent = `已完成 ${doneCount} / ${totalCount} (${pct}%)`;
+      document.getElementById('progress-fill').style.width = pct + '%';
+      document.getElementById('todo-badge').textContent = `${doneCount}/${totalCount}`;
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        renderTodos();
+      });
+    });
+
+    document.getElementById('reset-todos').addEventListener('click', () => {
+      if (confirm('确定要清空所有已勾选的进度吗？')) {
+        savedState = {};
+        try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+        renderTodos();
+      }
+    });
+
+    // 3. Budget Calculator (2-person shared vs 1-person solo)
+    const BUDGET_DATA = [
+      {
+        name: '🇮🇹 意大利（罗马+佛罗伦萨+米兰）',
+        date: '2027.05.01–05.09（9天7晚 · 请3天假）',
+        flight: [5500, 7200],
+        nights: '7 晚',
+        roomRate: '¥1,100 – ¥1,600 / 晚',
+        hotelRoomTotal: [7700, 11200],
+        note: '另加申根签+保险约 ¥900/人'
+      },
+      {
+        name: '🇰🇷 韩国 · 首尔（9月秋季大促档）',
+        date: '2027.09.02–09.05/06（4–5天, 按4晚计）',
+        flight: [1200, 1800],
+        nights: '4 晚（若住3晚再省¥350）',
+        roomRate: '¥600 – ¥900 / 晚',
+        hotelRoomTotal: [2400, 3600],
+        note: '10年韩签已备，签证费 ¥0 ✅'
+      },
+      {
+        name: '🇯🇵 日本 · 京都+大阪（红叶×黑五档）',
+        date: '2027.11.25–11.29（5天4晚 · 请3天假）',
+        flight: [1800, 2600],
+        nights: '4 晚（连住大阪梅田/心斋桥）',
+        roomRate: '¥800 – ¥1,200 / 晚',
+        hotelRoomTotal: [3200, 4800],
+        note: '住大阪逛京都，比住京都省一半房费'
+      }
+    ];
+
+    let budgetMode = 'duo';
+    const fmt = n => '¥' + n.toLocaleString('zh-CN');
+
+    function renderBudget() {
+      const factor = budgetMode === 'duo' ? 0.5 : 1;
+      document.getElementById('th-hotel-mode').textContent =
+        budgetMode === 'duo' ? '酒店成本 / 人（2人平摊）' : '酒店成本 / 人（1人独住整间）';
+
+      let fMin = 0, fMax = 0, hMin = 0, hMax = 0;
+      const tbody = document.getElementById('budget-tbody');
+      tbody.innerHTML = '';
+
+      BUDGET_DATA.forEach(row => {
+        const rHMin = Math.round(row.hotelRoomTotal[0] * factor);
+        const rHMax = Math.round(row.hotelRoomTotal[1] * factor);
+        const tMin = row.flight[0] + rHMin;
+        const tMax = row.flight[1] + rHMax;
+
+        fMin += row.flight[0]; fMax += row.flight[1];
+        hMin += rHMin; hMax += rHMax;
+
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>
+            <strong>${row.name}</strong>
+            <div style="font-size:12.5px;color:var(--muted);">${row.date}</div>
+            <div style="font-size:12px;color:var(--green);margin-top:2px;">${row.note}</div>
+          </td>
+          <td class="price-strong">${fmt(row.flight[0])} – ${fmt(row.flight[1])}</td>
+          <td>
+            <strong>${row.nights}</strong>
+            <div style="font-size:12.5px;color:var(--muted);">整间 ${row.roomRate}</div>
+          </td>
+          <td class="price-strong">${fmt(rHMin)} – ${fmt(rHMax)}</td>
+          <td class="price-strong" style="color:var(--rose);">${fmt(tMin)} – ${fmt(tMax)}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      const grandMin = fMin + hMin;
+      const grandMax = fMax + hMax;
+      const sumTr = document.createElement('tr');
+      sumTr.className = 'sum-row';
+      sumTr.innerHTML = `
+        <td>2027 全年 3 趟固定机酒总计<br><small>${budgetMode === 'duo' ? '按 2 人同行平摊房费计算' : '按 1 人全程独住整间四星计算'}</small></td>
+        <td class="price-strong">${fmt(fMin)} – ${fmt(fMax)}</td>
+        <td>共 14–15 晚核心四星</td>
+        <td class="price-strong">${fmt(hMin)} – ${fmt(hMax)}</td>
+        <td class="price-strong">${fmt(grandMin)} – ${fmt(grandMax)}</td>
+      `;
+      tbody.appendChild(sumTr);
+
+      const wMin = (grandMin / 10000).toFixed(2);
+      const wMax = (grandMax / 10000).toFixed(2);
+      document.getElementById('hero-budget').textContent = `¥${wMin}万–${wMax}万`;
+      document.getElementById('hero-budget-sub').textContent =
+        budgetMode === 'duo' ? '2人同行人均（含税机票+四星酒店）' : '1人独住整间（含税机票+四星酒店）';
+    }
+
+    document.querySelectorAll('.mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        budgetMode = btn.dataset.mode;
+        renderBudget();
+      });
+    });
+
+    renderTodos();
+    renderBudget();
+  </script>
+</body>
+</html>
