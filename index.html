@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#233863">
-  <meta name="description" content="Joey 的 2027 全年出境旅行主规划：杭州出发 · 五一意大利 + 9月初首尔大促 + 11月底日本关西红叶黑五 · 机酒拆分预算与月度待办打勾清单。">
-  <title>Joey 的 2027 全年旅行规划 & 月度执行清单</title>
+  <meta name="description" content="Joey 的 2027 全年出境旅行终极定版攻略：杭州出发 · 五一法意连线(冲多次法签) + 9月初首尔大促 + 11月底日本关西红叶黑五 · 全口径账单与月度打勾清单。">
+  <title>Joey 的 2027 全年旅行终极攻略 & 月度执行清单</title>
   <style>
     :root {
       --navy: #233863;
@@ -36,10 +36,9 @@
     a { color: #2f59a8; text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    .page-shell { max-width: 1100px; margin: 0 auto; padding: 0 22px 56px; }
+    .page-shell { max-width: 1120px; margin: 0 auto; padding: 0 22px 56px; }
 
-    /* Topbar */
-    .topbar { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .topbar { min-height: 68px; padding: 10px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     .brand { display: flex; align-items: center; gap: 11px; font-weight: 760; letter-spacing: .01em; }
     .brand-mark { width: 34px; height: 34px; border-radius: 11px; background: linear-gradient(135deg, #233863, #3d6cb9); color: #fff; display: grid; place-items: center; font-size: 16px; font-weight: 800; }
     .top-pills { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
@@ -47,7 +46,6 @@
     .pill-rose { background: var(--rose-soft); color: var(--rose); }
     .pill-green { background: var(--green-soft); color: var(--green); }
 
-    /* Hero */
     .hero {
       position: relative; overflow: hidden; border-radius: 28px;
       background: linear-gradient(130deg, #1d315c 0%, #2c4a82 54%, #4f5d95 100%);
@@ -59,25 +57,23 @@
       pointer-events: none;
     }
     .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #f9bfd2; }
-    .hero h1 { font-size: clamp(28px, 3.6vw, 44px); line-height: 1.18; letter-spacing: -.03em; margin: 10px 0 12px; }
-    .hero-desc { font-size: 15.5px; color: rgba(255,255,255,.86); max-width: 720px; margin: 0 0 22px; }
+    .hero h1 { font-size: clamp(27px, 3.5vw, 43px); line-height: 1.18; letter-spacing: -.03em; margin: 10px 0 12px; }
+    .hero-desc { font-size: 15.5px; color: rgba(255,255,255,.88); max-width: 780px; margin: 0 0 22px; }
     .hero-route {
       display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
       background: rgba(255,255,255,.11); backdrop-filter: blur(10px);
       border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 13px 16px;
     }
     .route-stop { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; }
-    .route-stop small { font-weight: 500; opacity: .82; font-size: 12.5px; }
+    .route-stop small { font-weight: 500; opacity: .84; font-size: 12.5px; }
     .route-arrow { opacity: .55; font-weight: 700; }
 
-    /* Quick Facts */
     .quick-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0 24px; }
     .fact-card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 17px 19px; display: flex; flex-direction: column; gap: 3px; }
     .fact-card span { font-size: 12.5px; color: var(--muted); font-weight: 600; }
     .fact-card strong { font-size: 20px; line-height: 1.28; color: var(--navy); }
     .fact-card small { font-size: 12.5px; color: var(--muted); }
 
-    /* Sticky Navigation Tabs */
     .main-tabs {
       position: sticky; top: 0; z-index: 20; display: flex; gap: 8px; flex-wrap: wrap;
       background: rgba(246, 248, 252, .93); backdrop-filter: blur(14px);
@@ -98,10 +94,9 @@
 
     .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin: 10px 0 18px; flex-wrap: wrap; }
     .section-head h2 { font-size: 25px; letter-spacing: -.02em; margin: 3px 0 0; }
-    .section-head p { font-size: 13.5px; color: var(--muted); margin: 0; max-width: 480px; }
+    .section-head p { font-size: 13.5px; color: var(--muted); margin: 0; max-width: 500px; }
     .sec-eyebrow { font-size: 11.5px; font-weight: 800; letter-spacing: .14em; color: var(--rose); text-transform: uppercase; }
 
-    /* Trip Cards (Tab 1) */
     .trip-grid { display: flex; flex-direction: column; gap: 18px; }
     .trip-card {
       background: var(--card); border: 1.5px solid var(--border); border-radius: 24px;
@@ -136,7 +131,6 @@
     .cost-chip { background: var(--navy-soft); color: var(--navy); font-weight: 750; padding: 4px 11px; border-radius: 99px; font-size: 13px; }
     .cost-chip.total { background: var(--navy); color: #fff; }
 
-    /* Checklist (Tab 2) */
     .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
     .filter-bar { display: flex; gap: 6px; flex-wrap: wrap; }
     .filter-btn {
@@ -151,10 +145,7 @@
     .reset-btn:hover { color: var(--red); border-color: #eebcb8; }
 
     .month-block { margin-bottom: 22px; }
-    .month-head {
-      display: flex; align-items: center; gap: 10px; margin-bottom: 10px;
-      padding-left: 4px;
-    }
+    .month-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; padding-left: 4px; flex-wrap: wrap; }
     .month-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--navy); flex: none; }
     .month-head h3 { margin: 0; font-size: 18px; color: var(--navy-dark); }
     .month-head span { font-size: 12.5px; color: var(--muted); font-weight: 600; }
@@ -174,19 +165,13 @@
     .todo-item.done { background: #f8fafd; opacity: .66; border-color: #e6ebf4; }
     .todo-item.done strong { text-decoration: line-through; color: #6e7b90; }
 
-    /* Cost Breakdown (Tab 3) */
-    .mode-switch {
-      display: inline-flex; background: #e8eef8; padding: 4px; border-radius: 12px; gap: 4px;
-    }
-    .mode-btn {
-      border: 0; background: transparent; color: #4f5e76; padding: 7px 14px;
-      border-radius: 9px; font-size: 13px; font-weight: 700;
-    }
+    .mode-switch { display: inline-flex; background: #e8eef8; padding: 4px; border-radius: 12px; gap: 4px; }
+    .mode-btn { border: 0; background: transparent; color: #4f5e76; padding: 7px 14px; border-radius: 9px; font-size: 13px; font-weight: 700; }
     .mode-btn.active { background: #fff; color: var(--navy); box-shadow: 0 2px 7px rgba(24,39,71,.09); }
 
     .table-card { background: #fff; border: 1px solid var(--border); border-radius: 20px; overflow: hidden; margin-bottom: 20px; }
     .table-scroll { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 720px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 740px; }
     th { background: #f3f6fc; color: var(--navy); font-weight: 750; text-align: left; padding: 13px 16px; border-bottom: 1px solid var(--border); font-size: 13px; }
     td { padding: 14px 16px; border-bottom: 1px solid #eef1f7; vertical-align: top; }
     tr:last-child td { border-bottom: 0; }
@@ -195,14 +180,13 @@
     .price-strong { font-weight: 800; color: var(--navy); white-space: nowrap; }
     tr.sum-row .price-strong { color: #ffdf9a; font-size: 16px; }
 
-    .compare-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
+    .compare-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 16px; }
     .cmp-card { background: #fff; border: 1.5px solid var(--border); border-radius: 18px; padding: 18px; }
     .cmp-card.rec { border-color: var(--navy); background: linear-gradient(180deg, #f6f9ff 0%, #ffffff 45%); }
     .cmp-card h4 { margin: 4px 0 6px; font-size: 16.5px; }
     .cmp-price { font-size: 21px; font-weight: 800; color: var(--navy); margin: 8px 0; }
     .cmp-card p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
 
-    /* Tips & Visa (Tab 4) */
     .tips-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
     .tip-card { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 20px 22px; }
     .tip-card.highlight { background: #fff9fb; border-color: #f0cad7; }
@@ -223,59 +207,59 @@
       <div class="brand">
         <div class="brand-mark">J</div>
         <div>
-          <div>Joey · 2027 全年出境旅行总规划</div>
-          <div style="font-size:12px;color:var(--muted);font-weight:500;">杭州出发 · 看景 × 购物节高性价比定制版</div>
+          <div>Joey · 2027 全年出境旅行终极定版攻略</div>
+          <div style="font-size:12px;color:var(--muted);font-weight:500;">杭州出发 · 法意连线(冲多次法签) × 首尔大促 × 日本关西红叶黑五</div>
         </div>
       </div>
       <div class="top-pills">
-        <span class="pill pill-green">🇰🇷 韩国 10 年多次签已备 ✅</span>
-        <span class="pill pill-rose">共请 8 天假 · 玩足 18 天</span>
+        <span class="pill pill-green">🇰🇷 韩10年签 ✅ + 🇯🇵 日3年签 ✅</span>
+        <span class="pill pill-rose">全年仅办 1 张法签 · 请 8 天玩 19 天</span>
       </div>
     </header>
 
     <section class="hero">
-      <div class="eyebrow">2027 MASTER TRAVEL CALENDAR · HANGZHOU BASE</div>
-      <h1>意 · 韩 · 日 三站黄金排期</h1>
+      <div class="eyebrow">2027 FINAL MASTER GUIDE · HANGZHOU BASE</div>
+      <h1>法意 · 首尔 · 日本关西 三站黄金攻略</h1>
       <p class="hero-desc">
-        避开春节与日韩关店潮，把全年预算精准投在「欧洲长日照花季奥莱 + 首尔初秋大促 + 京都巅峰红叶黑五」。三趟购物季按春夏 ➔ 早秋 ➔ 严冬完美接力，全年现金流均匀无压力。
+        你已手握「韩国10年多次签 + 日本3年多次签」，全年日韩实现 0 签证费说走就走！五一升级为合法「巴黎4晚 + 佛罗伦萨/米兰3晚」办杭州法签冲半年/1年多次申根签，配合黄金红眼航班、火车站/地铁口神级四星与现有工行星座+汇丰蓝狮子卡组，把每一分预算花在刀刃上。
       </p>
       <div class="hero-route">
-        <div class="route-stop">🇮🇹 <strong>5.1–5.9 意大利</strong> <small>(五一请3休9)</small></div>
+        <div class="route-stop">🇫🇷🇮🇹 <strong>5.1–5.9 法意连线</strong> <small>(五一请3休9 · 巴黎进米兰出)</small></div>
         <span class="route-arrow">➔</span>
-        <div class="route-stop">🇰🇷 <strong>9.2–9.5 首尔</strong> <small>(9月大促请2休4/5)</small></div>
+        <div class="route-stop">🇰🇷 <strong>9.2–9.6 首尔</strong> <small>(9月大促 · 请2–3天休4–5天)</small></div>
         <span class="route-arrow">➔</span>
-        <div class="route-stop">🇯🇵 <strong>11.25–11.29 京都+大阪</strong> <small>(红叶&黑五请3休5)</small></div>
+        <div class="route-stop">🇯🇵 <strong>11.25–11.29 京都+大阪</strong> <small>(红叶&黑五 · 请3休5)</small></div>
       </div>
     </section>
 
     <section class="quick-facts">
       <div class="fact-card">
-        <span>全年出境排期</span>
-        <strong>3 趟王牌国家</strong>
-        <small>每隔 3–4 个月出行一次</small>
+        <span>签证毕业进度</span>
+        <strong>仅需办 1 张法签</strong>
+        <small>韩10年+日3年双多次加持冲多次申根</small>
       </div>
       <div class="fact-card">
-        <span>年假总消耗</span>
-        <strong>8 天年假</strong>
-        <small>五一 3 天 + 9月初 2 天 + 11月底 3 天</small>
+        <span>年假消耗 & 天数</span>
+        <strong>8 天假玩 19 天</strong>
+        <small>首尔若选 9.2–9.5 仅需请 7 天假</small>
       </div>
       <div class="fact-card">
-        <span>全年机酒固定预算</span>
-        <strong id="hero-budget">¥1.52万–2.14万</strong>
-        <small id="hero-budget-sub">2人同行人均（共14晚四星+含税机票）</small>
+        <span>全年固定机酒预算</span>
+        <strong id="hero-budget">¥1.49万–2.11万</strong>
+        <small id="hero-budget-sub">2人同行人均（巴黎进米兰出更省）</small>
       </div>
       <div class="fact-card">
-        <span>签证准备进度</span>
-        <strong>韩签已免办 🎉</strong>
-        <small>仅需 2月办意签 + 10月核对日签</small>
+        <span>硬性全包总预算</span>
+        <strong id="hero-allin">¥2.53万–3.61万</strong>
+        <small>含签证/机酒/城市税/高铁/吃喝/门票</small>
       </div>
     </section>
 
     <nav class="main-tabs" aria-label="主导航">
-      <button class="main-tab active" data-tab="overview">🗺️ 三站行程 & 必买清单</button>
-      <button class="main-tab" data-tab="timeline">✅ 月度执行清单 <span class="tab-count" id="todo-badge">0/18</span></button>
-      <button class="main-tab" data-tab="budget">💰 从头到尾全口径总预算</button>
-      <button class="main-tab" data-tab="visa">⚠️ 签证时效红线 & 神卡抄底</button>
+      <button class="main-tab active" data-tab="overview">🗺️ 三站终极攻略 & 酒店航班</button>
+      <button class="main-tab" data-tab="timeline">✅ 月度执行清单 <span class="tab-count" id="todo-badge">0/17</span></button>
+      <button class="main-tab" data-tab="budget">💰 从头到尾全口径总账单</button>
+      <button class="main-tab" data-tab="visa">⚠️ 签证红线 & 神卡/奥莱抄底</button>
     </nav>
 
     <!-- TAB 1: OVERVIEW -->
@@ -283,57 +267,57 @@
       <div class="section-head">
         <div>
           <div class="sec-eyebrow">THREE SIGNATURE TRIPS</div>
-          <h2>2027 全年三站「景色 × 高性价比购物」详情</h2>
+          <h2>2027 全年三站「航线时刻 · 点名酒店 · 景色 · 扫货」定版方案</h2>
         </div>
-        <p>三站按季节分工采购：5月买大牌包表与反季羊绒大衣 ➔ 9月买早秋风衣卫衣与韩妆 ➔ 11月底黑五买过冬户外羽绒与日系护肤。</p>
+        <p>三站采购零重叠：5月法意买大牌包表/药妆/2.5折羊绒大衣 ➔ 9月首尔买早秋装/韩妆/免税返点 ➔ 11月底大阪黑五买户外羽绒/日系护肤。</p>
       </div>
 
       <div class="trip-grid">
-        <!-- Station 1: Italy -->
+        <!-- Station 1: France + Italy -->
         <article class="trip-card">
           <div class="trip-head">
             <div>
-              <div class="trip-step">STATION 01 · 五一长线王牌</div>
-              <h3 class="trip-title">🇮🇹 意大利（罗马 + 佛罗伦萨 + 米兰）</h3>
-              <p class="trip-sub">2027.05.01（周六）– 05.09（周日）｜9天7晚｜请 5/6、5/7、5/8（调休班）共 3 天假</p>
+              <div class="trip-step">STATION 01 · 五一法意双国高性价比王牌（合法办杭州法签冲多次申根！）</div>
+              <h3 class="trip-title">🇫🇷🇮🇹 法国巴黎（4晚）+ 意大利佛罗伦萨/米兰（3晚）</h3>
+              <p class="trip-sub">2027.05.01（周六）– 05.09（周日）｜9天7晚｜请 5/6、5/7、5/8（调休班）共 3 天假｜巴黎进、米兰出</p>
             </div>
             <div class="badge-row">
-              <span class="badge b-amber">☀️ 20:30日落·每天多玩2h</span>
-              <span class="badge b-green">🛍️ 原产地+奥莱+12%~15.5%退税</span>
-              <span class="badge b-navy">开口程不走回头路</span>
+              <span class="badge b-purple">🛂 法国住4晚>意3晚·合规申法签</span>
+              <span class="badge b-amber">☀️ 21:00日落·每天多玩2h</span>
+              <span class="badge b-green">🛍️ 米兰机场统一退法意两国税</span>
             </div>
           </div>
           <div class="trip-cols">
             <div class="info-panel">
-              <h4>🏛️ 当地核心景色（22°C 地中海花季）</h4>
+              <h4>🗼 当地核心景色 & 7晚丝滑动线</h4>
               <ul>
-                <li><strong>罗马 & 梵蒂冈（3晚）</strong>：斗兽场、特莱维许愿池、万神殿、圣彼得大教堂与梵蒂冈博物馆。</li>
-                <li><strong>佛罗伦萨 & 托斯卡纳（2晚）</strong>：圣母百花大教堂、米开朗基罗广场金色晚霞（可顺游比萨或五渔村蔚蓝海岸）。</li>
-                <li><strong>米兰（2晚）</strong>：米兰大教堂登顶、埃马努埃莱二世拱廊街拍。</li>
+                <li><strong>D1–D4 巴黎（连住4晚，`5.1–5.5`）</strong>：埃菲尔铁塔与战神广场、塞纳河日落游船、卢浮宫、蒙马特高地与凯旋门香街漫步。</li>
+                <li><strong>D5 跨国穿阿尔卑斯或快飞</strong>：早班机 1.5h（€50–80）直飞佛罗伦萨/米兰（或乘 TGV 高铁看阿尔卑斯雪山河谷直达米兰）。</li>
+                <li><strong>D5–D7 佛罗伦萨(2晚)+米兰(1晚)（或连住米兰3晚免搬箱，当天意铁1h50m往返佛罗伦萨）</strong>：圣母百花大教堂、米开朗基罗广场落日、米兰大教堂登顶。（<em>注：若偏爱罗马斗兽场，可随时切回纯意线办意签</em>）。</li>
               </ul>
             </div>
             <div class="info-panel shop-panel">
-              <h4>💎 高性价比必买品牌 & 商品（省 35%–65%）</h4>
+              <h4>💎 法意双主场必买清单（省 35%–65%）</h4>
               <ul>
-                <li><strong>Max Mara 剪标店 Intrend</strong>：全年约国内 <strong>2.5–3 折</strong>（¥3,000–5,000 拿下经典羊绒/羊毛大衣，5月反季尺码极全）。</li>
-                <li><strong>佛罗伦萨 The Mall 顶奢奥莱</strong>：Gucci、Prada、Miu Miu、BV、圣罗兰、Loro Piana 折后再退税约国内 <strong>3.5–5 折</strong>。</li>
-                <li><strong>专柜硬通货 & 本土香氛</strong>：LV、Celine、Loewe、Moncler 退税后稳定国内 <strong>6–7 折</strong>；佛罗伦萨百年修道院药妆 <strong>SMN</strong>、帕尔玛之水。</li>
+                <li><strong>巴黎专柜 & 3折药妆</strong>：<strong>老佛爷 / 春天百货</strong>（全中文退税柜台，LV / Chanel / Celine / Loewe 欧版最低原价+12%退税≈国内 <strong>6.5–7 折</strong>）；巴黎左岸 <strong>Citypharma 药妆店</strong>（修丽可/理肤泉/欧缇丽约国内 <strong>3–4.5 折</strong>）；RER A线直达 <strong>河谷购物村</strong>（Moncler/珑骧/Burberry）。</li>
+                <li><strong>意大利大衣 & 顶奢奥莱</strong>：米兰市中心 <strong>Max Mara 剪标店 Intrend</strong>（羊绒大衣约国内 <strong>2.5–3 折</strong>！）；佛罗伦萨 <strong>The Mall 奥莱</strong>（Gucci / Prada / BV / Miu Miu / Loro Piana 领9折VIP券+退税≈国内 <strong>3.5–5 折</strong>）+ <strong>SMN 百年修道院香氛</strong>。</li>
               </ul>
             </div>
           </div>
           <div class="info-panel" style="margin-top:12px;background:#f4f7fd;border-color:#dce6f7;">
-            <h4>✈️🏨 黄金航班时刻 & 高口碑酒店点名（1月中下旬锁免费取消房 + 买票）</h4>
+            <h4>✈️🏨 黄金买票时刻（1月中下旬出手）& 点名安全高口碑四星酒店</h4>
             <ul>
-              <li><strong>神级航班卡点</strong>：去程选 <code>4月30日(周五)深夜 23:55–次日01:00</code> 起飞、<code>5月1日清晨/上午</code> 落地罗马（0请假多玩1整天，且完美卡准5.1申根生效日！）；回程选 <code>5月8日(周六)晚 20:00–22:30</code> 米兰起飞（5/8白天逛满，还立省1晚酒店钱！）。</li>
-              <li><strong>点名酒店（均选中央火车站步行5分钟安全区，免拖箱走石板路）</strong>：<strong>罗马(3晚)</strong> <code>The Hive Hotel(蜂巢四星)</code> 或 <code>UNA HOTELS Decò Roma</code>；<strong>佛罗伦萨(2晚)</strong> <code>c-hotels Ambasciatori</code>（SMN站正对面，距The Mall大巴3分钟）；<strong>米兰(2晚)</strong> <code>Glam Milano</code> 或 <code>NYX Hotel Milan</code>（中央车站对面100米直达机场快线）。</li>
+              <li><strong>神级航班卡点</strong>：去程买 <code>4月30日(周五)深夜 23:55–次日01:30</code> 起飞 ➔ <code>5月1日清晨/上午</code> 落地巴黎 CDG（周五不请假、严丝合缝卡准 5.1 申根生效日、白赚 5/1 全天！）；回程买 <code>5月8日(周六)晚 20:00–22:30</code> 米兰 MXP 起飞（5/8 白天逛满，还<strong>立省 5/8 当晚 ¥1,300 房费</strong>！）。</li>
+              <li><strong>巴黎4晚（认准9区歌剧院/老佛爷安全区，买完包步行5分钟锁回酒店，绝不住北站18-20区！）</strong>：点名 <code>Hotel Astra Opéra - Astotel</code> 或 <code>Hotel Malte - Astotel</code>（巴黎神级 Astotel 集团，免费迷你吧+全城17家店免费下午茶甜点，距老佛爷与机场大巴站步行4分钟，早鸟 ¥1,250–1,650/晚）；备选 <code>Mercure Paris Opéra Louvre</code>。</li>
+              <li><strong>意大利3晚（认准中央火车站步行3分钟圈）</strong>：佛罗伦萨 <code>c-hotels Ambasciatori</code>（SMN站正对面，距The Mall大巴3分钟）；米兰 <code>Glam Milano</code> 或 <code>NYX Hotel Milan</code>（米兰中央车站对面100米，直上马尔彭萨机场快线去统一退法意两国税！）。</li>
             </ul>
           </div>
           <div class="trip-footer">
-            <span style="color:var(--muted);">✈️ 建议航线：杭州萧山一程联程（罗马进、米兰出），或高铁 1h 赴浦东直飞</span>
+            <span style="color:var(--muted);">✈️ 航线搜索切「多程/缺口程」：杭州/浦东 ➔ 巴黎 CDG ＋ 米兰 MXP ➔ 杭州/浦东（比罗马进便宜 ¥400–800）</span>
             <div class="cost-tags">
-              <span class="cost-chip">机票 ¥5,500–7,200</span>
-              <span class="cost-chip">7晚四星酒店人均 ¥3,850–5,600</span>
-              <span class="cost-chip total">机酒合计 ¥9,350–12,800/人</span>
+              <span class="cost-chip">机票 ¥5,100–6,800</span>
+              <span class="cost-chip">7晚四星酒店人均 ¥4,000–5,700</span>
+              <span class="cost-chip total">机酒合计 ¥9,100–12,500/人</span>
             </div>
           </div>
         </article>
@@ -342,47 +326,47 @@
         <article class="trip-card">
           <div class="trip-head">
             <div>
-              <div class="trip-step">STATION 02 · 初秋美妆&秋装扫货档</div>
+              <div class="trip-step">STATION 02 · 初秋美妆&秋装扫货档（10年韩签 ¥0 说走就走）</div>
               <h3 class="trip-title">🇰🇷 韩国 · 首尔</h3>
-              <p class="trip-sub">2027.09.02（周四）– 09.05（周日）｜4天3晚（请 2 天假）｜*想玩5天可多请 9/6 周一休至 9.6*</p>
+              <p class="trip-sub">2027.09.02（周四）– 09.06（周一）｜5天4晚（请3天假）｜*若想省1天假选 `9.2–9.5` 4天3晚仅请2天假，再省~¥700*</p>
             </div>
             <div class="badge-row">
-              <span class="badge b-green">🛂 已有10年多次签·免办签</span>
+              <span class="badge b-green">🛂 10年韩签已备·签证费¥0</span>
               <span class="badge b-rose">🔥 Olive Young 9月秋季大促</span>
-              <span class="badge b-navy">✈️ 萧山直飞 2h 淡季地板价</span>
+              <span class="badge b-navy">✈️ 萧山直飞 2h 淡季白菜价</span>
             </div>
           </div>
           <div class="trip-cols">
             <div class="info-panel">
               <h4>🌇 当地核心景色（20°C–25°C 初秋晴空）</h4>
               <ul>
-                <li><strong>汉江与城市夜景</strong>：已出梅雨季，傍晚盘浦汉江公园吹风看喷泉、南山 N 首尔塔全景夜景。</li>
-                <li><strong>人文与时髦街区漫步</strong>：景福宫、北村韩屋村/三清洞初秋街拍；圣水洞工业风咖啡馆与首尔林绿荫散步。</li>
-                <li><strong>变美顺路排期</strong>：清潭洞明星沙龙做造型 + 江南皮肤科光电保养（紫外线转弱易恢复）。</li>
+                <li><strong>汉江与城市夜景</strong>：已出梅雨季，傍晚盘浦汉江公园吹风看彩虹喷泉、南山 N 首尔塔全景夜景。</li>
+                <li><strong>人文与时髦街区漫步</strong>：景福宫、北村韩屋村/三清洞初秋街拍；圣水洞咖啡馆与首尔林散步。</li>
+                <li><strong>变美顺路排期</strong>：清潭洞明星沙龙做头发 + 江南皮肤科光电保养（初秋紫外线转弱易恢复）。</li>
               </ul>
             </div>
             <div class="info-panel shop-panel">
-              <h4>🛍️ 高性价比必买品牌 & 商品（省 35%–55%）</h4>
+              <h4>🛍️ 高性价比必买清单（省 35%–55%）</h4>
               <ul>
-                <li><strong>Olive Young 9月大促（올영세일）</strong>：通常 8月底–9月首周连促 7 天，最高 3 折 + 大量 1+1 限定套组，满 ₩15,000 现场立退税。</li>
-                <li><strong>韩系早秋装 & 买手店</strong>：圣水洞/汉南洞 <strong>ADER error、Matin Kim、Mardi、emis、Gentle Monster</strong>（早秋风衣/西装/卫衣最好买）。</li>
-                <li><strong>户外限定 & 市区高性价比奥莱</strong>：现代百货买当季 <strong>北面白标</strong>；想淘 3–6 折断码北面/可隆/MLB/运动鞋，地铁直达 <strong>加山数码园区奥莱（Mario+现代加山）</strong> 或 <strong>东大门现代城市奥莱</strong>（营业至21:00）。</li>
+                <li><strong>Olive Young 9月大促（올영세일）</strong>：8月底–9月首周连促7天，最高3折+1+1套组，满 ₩15,000 收银台凭护照立退税。</li>
+                <li><strong>圣水洞/汉南洞早秋装</strong>：<strong>ADER error、Matin Kim、Mardi、emis、Gentle Monster</strong>（韩系早秋风衣/西装/卫衣全年最好看）。</li>
+                <li><strong>免税店散客返点 & 市区奥莱</strong>：明洞新世界/乐天走<strong>自由行金卡+团号返点</strong>买大牌护肤（国内 <strong>3.5–5 折</strong>）；地铁直达 <strong>加山数码园区奥莱（Mario+现代加山）</strong> 或 <strong>东大门现代城市奥莱</strong>（至21:00）淘 4–6 折北面/可隆/MLB。</li>
               </ul>
             </div>
           </div>
           <div class="info-panel" style="margin-top:12px;background:#f4f7fd;border-color:#dce6f7;">
-            <h4>✈️🏨 黄金航班时刻 & 高口碑酒店点名（7月中旬买票 + 支付宝进Agoda锁房）</h4>
+            <h4>✈️🏨 黄金买票时刻（7月中旬出手）& 点名高性价比四星酒店</h4>
             <ul>
               <li><strong>最省钱航班时刻</strong>：去程选 <code>9月2日(周四)上午 09:00–12:00</code> 萧山T4直飞仁川（周四飞比周五便宜25%，14点前已到酒店）；回程选 <code>9月5日/6日下午 16:00–19:30</code> 仁川起飞（上午还能补完OY最后一波）。</li>
-              <li><strong>点名酒店（地铁2号线乙支路入口/3街，比明洞中心静且便宜15%，一线直达圣水/江南）</strong>：首选 <code>Nine Tree by Parnas Myeongdong II(明洞九树2号店，25㎡能摊双大箱)</code>、<code>Four Points Myeongdong(乙支路福朋喜来登)</code> 或 <code>L7 Myeongdong(门口即6015机场大巴)</code>（淡季 ¥620–880/晚）。</li>
+              <li><strong>点名酒店（地铁2号线乙支路入口/3街，比明洞中心静且便宜15%，一线直达圣水/江南）</strong>：首选 <code>Nine Tree by Parnas Myeongdong II(明洞九树2号店，25㎡能摊双大箱，¥620–800/晚)</code>、<code>Four Points Myeongdong(乙支路福朋喜来登)</code> 或 <code>L7 Myeongdong(门口即6015机场大巴)</code>。</li>
             </ul>
           </div>
           <div class="trip-footer">
-            <span style="color:var(--muted);">🏨 建议连住：明洞 / 乙支路入口四星（2号线直达圣水/江南，6015大巴直达仁川）</span>
+            <span style="color:var(--muted);">⚠️ 入境唯一必做：起飞前 72h 内上官网 www.e-arrivalcard.go.kr 免费填报电子入境卡存二维码</span>
             <div class="cost-tags">
               <span class="cost-chip">机票 ¥1,200–1,800</span>
-              <span class="cost-chip">3–4晚酒店人均 ¥950–1,800</span>
-              <span class="cost-chip total">机酒合计 ¥2,150–3,600/人</span>
+              <span class="cost-chip">4晚四星酒店人均 ¥1,200–1,800</span>
+              <span class="cost-chip total">机酒合计 ¥2,400–3,600/人</span>
             </div>
           </div>
         </article>
@@ -391,44 +375,44 @@
         <article class="trip-card">
           <div class="trip-head">
             <div>
-              <div class="trip-step">STATION 03 · 年度收官王牌（红叶 × 黑五）</div>
-              <h3 class="trip-title">🇯🇵 日本 · 关西（京都看景 + 大阪扫货）</h3>
-              <p class="trip-sub">2027.11.25（周四）– 11.29（周一）｜5天4晚｜请 11/25、11/26、11/29 共 3 天假（11/26 即黑五正日子）</p>
+              <div class="trip-step">STATION 03 · 年度收官王牌（红叶 × 黑五 · 日本3年多次签 ¥0 直飞！）</div>
+              <h3 class="trip-title">🇯🇵 日本 · 关西（京都看巅峰红叶 + 大阪黑五扫货）</h3>
+              <p class="trip-sub">2027.11.25（周四）– 11.29（周一）｜5天4晚｜请 11/25、11/26、11/29 共 3 天假（11/26 即黑五当天）</p>
             </div>
             <div class="badge-row">
-              <span class="badge b-rose">🍁 京都红叶全盛期</span>
-              <span class="badge b-purple">🏷️ 11.26 Black Friday 黑五折上折</span>
-              <span class="badge b-green">✈️ 萧山直飞大阪 2.5h</span>
+              <span class="badge b-green">🛂 3年日签已备·免办签¥0</span>
+              <span class="badge b-rose">🍁 京都红叶最红一周</span>
+              <span class="badge b-purple">🏷️ 11.26 黑五 + 临空城奥莱</span>
             </div>
           </div>
           <div class="trip-cols">
             <div class="info-panel">
               <h4>🍁 当地核心景色（古都红叶天花板）</h4>
               <ul>
-                <li><strong>京都红叶名所（白天电车30分钟往返）</strong>：清水寺悬空舞台枫海、东福寺通天桥、岚山渡月桥与嵯峨野观光小火车、永观堂夜枫。</li>
-                <li><strong>奈良 / 宇治（可选半日）</strong>：奈良公园银杏红叶下喂小鹿，或宇治川畔喝抹茶。</li>
-                <li><strong>大阪都市霓虹</strong>：道顿堀心斋桥夜游、梅田蓝天大厦空中庭园俯瞰关西夜景。</li>
+                <li><strong>京都红叶名所（白天从大阪坐JR 29分钟往返）</strong>：清水寺悬空舞台枫海、东福寺通天桥、岚山渡月桥与嵯峨野观光小火车、永观堂夜枫。</li>
+                <li><strong>奈良 / 宇治（可选半日）</strong>：奈良公园红叶银杏下喂小鹿，或宇治川畔吃抹茶甜品。</li>
+                <li><strong>大阪都市夜景 & 临空城海景</strong>：道顿堀心斋桥霓虹、梅田蓝天大厦夜景、临空城海滨摩天轮看跨海飞机起降。</li>
               </ul>
             </div>
             <div class="info-panel shop-panel">
-              <h4>🧥 高性价比必买品牌 & 商品（10%免税+95折券+黑五）</h4>
+              <h4>🧥 黑五必买清单（10%免税 + 百货93/95折券 + 黑五折上折）</h4>
               <ul>
                 <li><strong>过冬户外神牌（省 35%–50%）</strong>：<strong>Montbell</strong>（羽绒/冲锋衣仅国内半价）、<strong>北面紫标</strong>（日本独占）、<strong>始祖鸟 / Patagonia / Snow Peak</strong>、鬼冢虎日本製 / Salomon。</li>
                 <li><strong>日系潮牌 & 中古奢品</strong>：<strong>三宅一生 BAO BAO / Pleats Please</strong>（约国内 5.5–6.5 折）、Human Made、CDG、大阪 <strong>Orange Street</strong> 潮牌街与心斋桥中古包表。</li>
-                <li><strong>临空城奥特莱斯（关西机场前1站·黑五10天大促）</strong>：回程飞杭州前顺路逛 3–4h 零绕路！扫 <strong>Snow Peak / 北面 / Nike / NB / 拉夫劳伦 / BEAMS 等日系买手店 3–5 折</strong> + 外国人95折券 + 免税。</li>
-                <li><strong>日系贵妇美妆 & 家电</strong>：梅田阪急/大丸买 <strong>SK-II、CPB、黛珂、POLA</strong>（约国内 5.5 折），BicCamera 黑五买松下吹风机/美容仪。</li>
+                <li><strong>临空城奥莱（机场前1站·黑五10天大促）</strong>：回程顺路狂扫 <strong>拉夫劳伦（国内3–4折）、BEAMS/UA/Ships日系买手店大衣（3–5折）、Nike/NB/北面/Snow Peak</strong> + 外国人95折券 + 免税！</li>
+                <li><strong>贵妇护肤 & 药妆家电</strong>：梅田阪急/大丸买 <strong>SK-II、CPB、黛珂、POLA</strong>；药妆/BicCamera 扫 <strong>10%免税+7%条码双券</strong>。</li>
               </ul>
             </div>
           </div>
           <div class="info-panel" style="margin-top:12px;background:#f4f7fd;border-color:#dce6f7;">
-            <h4>✈️🏨 黄金航班时刻 & 高口碑酒店点名（7月中旬先锁酒店 + 9月底买机票！）</h4>
+            <h4>✈️🏨 黄金买票时刻（7月先锁房 + 9月底买票！）& 点名大阪神级酒店</h4>
             <ul>
-              <li><strong>必卡回程晚班机</strong>：去程 <code>11月25日(周四)上午</code> 萧山直飞关西；回程<strong>务必买 <code>11月29日(周一) 16:30–20:00</code> 关西起飞的下午/晚班机</strong>——早上退房刚好去机场前1站的「临空城奥莱」寄存行李狂扫 4 小时黑五尾单再进机场！</li>
-              <li><strong>点名酒店（连住大阪梅田或本町，绝不住¥2000+的红叶季京都）</strong>：<strong>梅田首选</strong> <code>Hotel Hankyu RESPIRE OSAKA(阪急龙仕柏，友都八喜与阪急百货正楼上，JR 29分钟到京都)</code> 或 <code>Hotel Intergate Osaka Umeda(带免费温泉大浴场解乏+夜宵，¥780–1,050/晚)</code>；<strong>高性价比省钱备选</strong> <code>本町站 Miyako City Osaka Hommachi(都城市酒店，带阳台步行10分钟到心斋桥，¥680–880/晚)</code>。</li>
+              <li><strong>必卡回程晚班机</strong>：去程 <code>11月25日(周四)上午</code> 萧山直飞关西；回程<strong>务必买 <code>11月29日(周一) 16:30–20:00</code> 关西起飞的晚班机</strong>——早上退房坐电车直达机场前1站「临空城奥莱」寄箱狂扫 4 小时黑五尾单，再花 5 分钟进机场飞回杭州！</li>
+              <li><strong>点名酒店（7月中旬提前4个月锁大阪，立省京都一半房费！）</strong>：① 梅田交通购物王 <code>Hotel Hankyu RESPIRE OSAKA(阪急龙仕柏，友都八喜与阪急百货正楼上，JR 29分钟直达京都，¥920–1,180/晚)</code>；② 泡汤解乏王 <code>Hotel Intergate Osaka Umeda(梅田因特盖特，带免费温泉大浴场+夜宵茶泡饭，¥780–1,050/晚)</code>；③ 省钱大房备选 <code>本町站 Miyako City Osaka Hommachi(都城市酒店，带阳台步行10分钟到心斋桥，¥660–860/晚)</code>。</li>
             </ul>
           </div>
           <div class="trip-footer">
-            <span style="color:var(--muted);">💡 省钱铁律：全程连住大阪梅田/心斋桥（JR新快速29分钟到京都），比住京都红叶季酒店省一半！</span>
+            <span style="color:var(--muted);">🎉 去年已办妥日本3年多次签且东京已激活，彻底告别单次签90天倒计时烦恼！</span>
             <div class="cost-tags">
               <span class="cost-chip">机票 ¥1,800–2,600</span>
               <span class="cost-chip">4晚四星酒店人均 ¥1,600–2,400</span>
@@ -444,20 +428,20 @@
       <div class="section-head">
         <div>
           <div class="sec-eyebrow">ACTIONABLE TO-DO TIMELINE</div>
-          <h2>2027 月度关键节点执行清单（已适配你的10年韩签）</h2>
+          <h2>2027 月度关键节点执行清单（已免除日韩办签！）</h2>
         </div>
-        <p>点击任意条目即可打勾，进度自动保存在本地浏览器中，随时打开核对。</p>
+        <p>点击条目即可打勾，进度自动保存在本地浏览器中。</p>
       </div>
 
       <div class="toolbar">
         <div class="filter-bar">
           <button class="filter-btn active" data-filter="all">全部节点</button>
-          <button class="filter-btn" data-filter="it">🇮🇹 意大利筹备</button>
+          <button class="filter-btn" data-filter="eu">🇫🇷🇮🇹 法意筹备</button>
           <button class="filter-btn" data-filter="kr">🇰🇷 首尔筹备</button>
           <button class="filter-btn" data-filter="jp">🇯🇵 日本筹备</button>
         </div>
         <div class="progress-wrap">
-          <span id="progress-text">已完成 0 / 18</span>
+          <span id="progress-text">已完成 0 / 17</span>
           <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
           <button class="reset-btn" id="reset-todos" type="button">重置勾选</button>
         </div>
@@ -486,7 +470,7 @@
               <tr>
                 <th>站次 & 出行日期</th>
                 <th>往返含税机票 / 人<br><small style="font-weight:500;color:var(--muted);">含20–23kg托运行李额</small></th>
-                <th>住宿晚数 & 整间单晚均价<br><small style="font-weight:500;color:var(--muted);">核心商圈四星/精品酒店</small></th>
+                <th>住宿晚数 & 整间单晚均价<br><small style="font-weight:500;color:var(--muted);">点名安全区四星精品酒店</small></th>
                 <th id="th-hotel-mode">酒店成本 / 人（2人平摊）</th>
                 <th>单站机酒合计 / 人</th>
               </tr>
@@ -499,9 +483,9 @@
       <div class="section-head" style="margin-top:28px;">
         <div>
           <div class="sec-eyebrow">END-TO-END ALL-IN COST</div>
-          <h2>从出家门到回家门 · 全年 7 大硬性支出全口径总表</h2>
+          <h2>从出杭州家门到回家门 · 全年 7 大硬性支出全口径总账单</h2>
         </div>
-        <p>已把极易漏算的申根签+强制险、意大利退房必交城市税、意铁城际高铁、三站餐饮、门票及流量卡全部算入。</p>
+        <p>日韩双多次签已省掉全部日韩签证费！表内已含法签+强制险、法意退房城市税、跨国交通与意铁、全程餐饮、门票及流量卡。</p>
       </div>
 
       <div class="table-card">
@@ -510,7 +494,7 @@
             <thead>
               <tr>
                 <th>费用科目（不含购物/医美）</th>
-                <th>🇮🇹 意大利（9天7晚）</th>
+                <th>🇫🇷🇮🇹 法意连线（9天7晚）</th>
                 <th>🇰🇷 首尔（按5天4晚计）</th>
                 <th>🇯🇵 京都+大阪（5天4晚）</th>
                 <th>2027 全年三站科目小计</th>
@@ -521,48 +505,18 @@
         </div>
       </div>
 
-      <div class="compare-grid" style="grid-template-columns:repeat(2,1fr);margin-bottom:10px;">
+      <div class="compare-grid" style="margin-bottom:10px;">
         <div class="cmp-card rec">
           <span class="badge b-green">🛍️ 加上「克制实用档」购物 & 美发（+¥1.5万–2.2万）</span>
           <h4>全年落地全包总盘子（硬成本 + 实用买买买）</h4>
-          <div class="cmp-price" id="allin-tier1">¥40,550 – ¥58,400 / 人</div>
-          <p>参考配置：意大利买 1 件 Intrend 羊绒大衣 + 1 只奥莱轻奢包/墨镜（¥7k–10k）；首尔做头发 + OY大促囤护肤 + 圣水秋装（¥3.5k–5.5k）；日本黑五买 Montbell/北面羽绒冲锋衣 + 专柜护肤 + 临空城运动鞋（¥4.5k–6.5k）。</p>
+          <div class="cmp-price" id="allin-tier1">¥40,320 – ¥58,090 / 人</div>
+          <p>参考配置：法意买 1 件 Intrend 羊绒大衣 + 1 只轻奢/入门奢品包 + 3折法系药妆（¥7k–10k）；首尔做头发 + OY大促囤护肤 + 圣水秋装（¥3.5k–5.5k）；日本黑五买 Montbell/北面羽绒冲锋衣 + 专柜护肤 + 临空城运动鞋（¥4.5k–6.5k）。</p>
         </div>
         <div class="cmp-card">
           <span class="badge b-rose">💎 加上「尽兴扫货+轻医美档」（+¥3.0万–5.0万）</span>
           <h4>全年落地全包总盘子（硬成本 + 大牌包&医美畅买）</h4>
-          <div class="cmp-price" id="allin-tier2">¥55,550 – ¥86,400 / 人</div>
-          <p>参考配置：意大利入手 1 只一线重奢包（LV/Gucci/Celine）+ Max Mara 大衣（¥1.5万–2.8万）；首尔做头发 + 江南皮肤科光电/丽珠兰 + 免税店大牌套组（¥7k–1.1万）；日本黑五扫始祖鸟/北面紫标/三宅一生 + 贵妇护肤（¥8k–1.2万）。</p>
-        </div>
-      </div>
-
-      <div class="section-head" style="margin-top:28px;">
-        <div>
-          <div class="sec-eyebrow">PLAN COMPARISON</div>
-          <h2>微调方案成本横向参照（按2人同行人均）</h2>
-        </div>
-      </div>
-      <div class="compare-grid">
-        <div class="cmp-card rec">
-          <span class="badge b-navy">🌟 当前锁定方案（最省钱均匀）</span>
-          <h4>5月意 + 9月初韩 + 11月底日</h4>
-          <div class="cmp-price">¥15,150 – ¥21,400</div>
-          <p><strong>机票总计</strong>：¥8,500–11,600｜<strong>酒店总计</strong>：¥6,650–9,800（14–15晚）</p>
-          <p>请假 8 天（若首尔玩4天仅请7–8天）。全年每隔3–4个月出行一次，避开国庆高价机票，还多了 Olive Young 9月大促。</p>
-        </div>
-        <div class="cmp-card">
-          <span class="badge b-green">最少请假备选</span>
-          <h4>5月意 + 10月国庆韩 + 11月底日</h4>
-          <div class="cmp-price">¥16,850 – ¥23,500</div>
-          <p><strong>机票总计</strong>：¥9,800–13,200｜<strong>酒店总计</strong>：¥7,050–10,300（15晚）</p>
-          <p>全年仅请 <strong>6 天假</strong>（国庆 `10.1–10.5` 去首尔0请假），代价是国庆首尔机票贵约 ¥1,200 且无 OY 大促。</p>
-        </div>
-        <div class="cmp-card">
-          <span class="badge b-rose">春樱+秋叶备选</span>
-          <h4>4月清明韩 + 10月国庆意 + 11月底日</h4>
-          <div class="cmp-price">¥16,700 – ¥23,500</div>
-          <p><strong>机票总计</strong>：¥9,300–12,700｜<strong>酒店总计</strong>：¥7,400–10,800（16晚）</p>
-          <p>请假 7 天。能看 4 月首尔樱花，但 10 月欧洲与 11 月日本连飞，下半年刷卡账单较集中。</p>
+          <div class="cmp-price" id="allin-tier2">¥55,320 – ¥86,090 / 人</div>
+          <p>参考配置：巴黎老佛爷/The Mall 入手重奢包（LV/Chanel/Celine/Gucci）+ 大衣（¥1.5万–2.8万）；首尔做头发 + 江南皮肤科光电/丽珠兰 + 免税店返点套组（¥7k–1.1万）；日本黑五扫始祖鸟/北面紫标/三宅一生 + 贵妇护肤（¥8k–1.2万）。</p>
         </div>
       </div>
     </section>
@@ -571,75 +525,55 @@
     <section class="view" id="view-visa">
       <div class="section-head">
         <div>
-          <div class="sec-eyebrow">VISA DEADLINES · WALLET · OUTLETS</div>
-          <h2>签证有效期红线预警、你的神卡最优刷法 & 三国抄底秘籍</h2>
+          <div class="sec-eyebrow">VISA REDLINES · WALLET · OUTLETS</div>
+          <h2>签证时效红线、你手头 4 张神卡刷法 & 三站折上折秘籍</h2>
         </div>
       </div>
 
       <div class="tip-card" style="border:1.5px solid #e7b5b0;background:#fff7f6;margin-bottom:16px;">
-        <h3 style="color:#a62c22;margin:0 0 10px;">🚨 极易踩雷！2027 三国签证与护照「有效期 / 时效」5 条红线</h3>
+        <h3 style="color:#a62c22;margin:0 0 10px;">🚨 极易踩雷！签证与护照「有效期 / 时效」4 条红线（日韩双多次已免签忧！）</h3>
         <ul style="margin:0;padding-left:18px;font-size:13.8px;color:#4a2c2a;line-height:1.65;">
-          <li><strong>1. 意大利申根首签「卡天卡生效日 + 单次入境」陷阱（不是默认给半年！）</strong>：首次办意签，领馆通常会<strong>严格按你交的机票日期批生效日和停留天数</strong>（例如交 5.1–5.8 行程，签证往往批 <code>5.1生效、可停留8–10天、单次入境 01</code>，仅在失效日多给15天缓冲）。<strong>⚠️ 绝不能在出签后把去程机票改早到 4月30日落地（差1天都会被航司拒载），中途也绝不能出申根区（如去英国/土耳其）再回米兰坐飞机！</strong></li>
-          <li><strong>2. 申根签「最早提前 6 个月办 + 银行流水 15 天保鲜期」</strong>：5.1 出发最早前一年11月就能递签（我们排在 2 月下旬递签正处黄金期）；但注意<strong>工资卡流水打印日期距递签当天不能超过 15 天</strong>（太早打出来的流水杭州签证中心拒收，递签前一周内再去拉！）。</li>
-          <li><strong>3. 你的护照有效期必须到「2028 年 6 月 1 日」以后！</strong>：虽然申根只要求离境后护照剩 3 个月有效期，但中东转机航司及 9 月韩国、11 月底日本均要求<strong>入境时护照有效期 ≥ 6 个月</strong>。若护照在 2028 年上半年到期，务必在 <strong>2027年1月初先换新护照</strong>，再用新护照办意签 + 在 <code>visa.go.kr</code> 免费变更韩国10年签护照号！</li>
-          <li><strong>4. 日本单次电子签有效期「只有 3 个月（90天）」—— 千万别办早了！</strong>：日本单次签从<strong>下签日算起 90 天内必须入境</strong>（三年多次签也要求下签后 3 个月内完成首飞）。你 <code>11.25</code> 才飞大阪，<strong>绝不能在 8 月底前办日签</strong>（否则没出发就过期作废了！），必须卡在 <strong>9月下旬 – 10月中旬</strong> 再递交！</li>
-          <li><strong>5. 欧盟 EES 生物识别通关 & 免办 ETIAS 提醒</strong>：首次持新申根签在罗马机场入境需走人工通道录指纹拍照，落地当天预留 <strong>60–90 分钟</strong> 出关，别把第一天的意铁车票买太紧。（注：ETIAS 仅针对免签国护照，中国护照持申根签入境<strong>无需</strong>办 ETIAS，谨防收费代办诈骗）。</li>
-          <li><strong>💡 签证高性价比合法进阶（法签半年/1年多次 & 日签3年多次）</strong>：① 若只去意大利<strong>绝不可假造行程骗法签</strong>（会被拒载遣返），但若把五一合法改为<strong>「巴黎 4 晚 + 米兰/佛罗伦萨 3 晚（巴黎进米兰出）」</strong>，法国晚数最多即可合规在杭州法签中心办<strong>法签</strong>（3–8工作日极速出签，凭你的大厂在职+10年韩签高概率拿<strong>3个月–1年多次申根签</strong>，机票还便宜¥500+！）；② 10月办日签时建议多花 ~¥200 直升<strong>日本三年多次签</strong>，配齐韩10年+日3年+法多次！</li>
+          <li><strong>1. 法国申根签合规铁律 & 生效日红线</strong>：因行程为<strong>「巴黎住 4 晚 > 意大利住 3 晚，且巴黎首入」</strong>，100% 合规在<strong>杭州法国签证中心（上城区环站东路859号金龙中心铭腾大厦A座705-707室）</strong>递签，使馆 24–48h 极速审理（3–8工作日到手）。附上你的<strong>日本3年多次签 + 韩国10年多次签复印件</strong>，极易获批<strong>3个月–1年多次申根签</strong>！<em>⚠️ 下签后第一时间核对签证页 <code>From</code> 生效日：选 <code>4月30日深夜起飞、5月1日清晨落地巴黎</code> 严丝合缝合规，绝不可改成 4月30日当天落地欧洲！</em></li>
+          <li><strong>2. 申根银行流水「15 天保鲜期」</strong>：申根最早可提前 6 个月办（2月下旬递签正处黄金期），但<strong>近3–6个月工资卡流水打印日期距递签当天不得超过 15 天</strong>（递签前 3–5 天再去银行拉流水，打太早现场拒收！）。</li>
+          <li><strong>3. 护照有效期必须到「2028 年 6 月 1 日」以后</strong>：中东转机航司及 9 月韩国、11 月底日本均要求入境时护照剩余有效期 ≥ 6 个月。若你的护照在 2028 年 6 月前到期，建议 <strong>2027年1月初先换新护照</strong>（日本3年签支持新旧护照同持直接飞；韩国10年签在 <code>visa.go.kr</code> 在线免费变更护照号；2月直接用新护照办法签）。</li>
+          <li><strong>4. 欧盟 EES 生物识别通关 & 最后一站统一退税</strong>：① 首次持新申根签在巴黎机场入境需走人工柜台录指纹拍照，预留 <strong>60–90 分钟</strong> 出关（中国护照持申根签<strong>无需</strong>办 ETIAS）；② 法国和意大利同属欧盟关税区，<strong>在巴黎老佛爷/河谷村开的退税单，和意大利买的退税单一起，全部在离开欧盟的最后一站「米兰马尔彭萨机场 MXP」统一海关核验退税</strong>（老佛爷千万别选现场退现金，选机场退税单到米兰退信用卡/支付宝最稳！）。</li>
         </ul>
       </div>
 
       <div class="tips-grid">
         <div class="tip-card highlight">
-          <h3>💳 你手头的卡已是顶配（无需新办！）· 最优刷卡分工</h3>
+          <h3>💳 你手头的卡已是毕业顶配（无需新办！）· 刷卡顺位</h3>
           <ul>
-            <li><strong>第 1 顺位（冲返现+做担保）👉 工行星座 Visa 单标卡</strong>：免 1.5% 货转费！行前在工行 App 报名<strong>「境外 1% 笔笔返现（无上限）+ 爱购全球阶梯返现（最高10%）」</strong>。<strong>意大利酒店押金、机场退税担保、大牌首波消费</strong>全刷它先把返现拿满！</li>
-            <li><strong>第 2 顺位（逢低锁汇+0损耗日常拍卡+免费取现）👉 香港汇丰「蓝狮子」万事达扣账卡</strong>：平时看欧元(EUR)、日元(JPY)跌了就在 HSBC HK App 分批换好锁汇！在意、日刷蓝狮子（绑 Apple Pay 拍手机）直接 1:1 扣外币子账户，<strong>0 手续费 + 0.4% 无上限回赠</strong>；在韩国刷韩元直接扣港币户同样 <strong>0 手续费 + 0.4% 回赠</strong>！当地缺零钱直接找银行 ATM 取现免汇丰侧手续费。<em>（红狮子银联卡放家里不用带出国）</em></li>
-            <li><strong>第 3 顺位（备用取现+商户礼遇）👉 香港中银卡 & 工行星座银联</strong>：建议在 BOCHK App 免费申领一张<strong>「中银万事达扣账卡」</strong>做蓝狮子双备份（去大阪门真三井奥莱凭中银卡还能领 2 张 500 日元券）；工行银联绑<strong>云闪付领「优计划」</strong>在日韩百货/免税店薅满减。</li>
-            <li><strong>⚠️ 必做开关 & 防 DCC</strong>：出发前在 HSBC HK 和 BOCHK App 开启<strong>「海外交易 & 海外 ATM 提款限额开关」</strong>；刷卡遇问“刷人民币/港币还是当地货币”，<strong>100% 选当地货币(EUR/KRW/JPY)</strong>！</li>
+            <li><strong>第 1 顺位（冲返现+押金退税担保）👉 工行星座 Visa 单标卡</strong>：免 1.5% 货转费！行前在工行 App 报名<strong>「境外 1% 笔笔返现（无上限）+ 爱购全球阶梯返现（最高10%）」</strong>。<strong>法意四星酒店押金、米兰机场退税担保、大牌首波消费</strong>全刷它先把返现池吃满！</li>
+            <li><strong>第 2 顺位（逢低锁汇+0损耗拍卡+免费取现）👉 香港汇丰「蓝狮子」万事达扣账卡</strong>：平时看欧元(EUR)、日元(JPY)跌了就在 HSBC HK App 分批换好锁汇！在法意、大阪拍 Apple Pay 蓝狮子直接 1:1 扣外币户，<strong>0 手续费 + 0.4% 无上限回赠</strong>；在首尔刷韩元直接扣港币户同样 <strong>0 手续费 + 0.4% 回赠</strong>！当地缺零钱找银行 ATM（或日本7-11）现取免汇丰侧手续费。<em>（红狮子银联卡放家里不用带）</em></li>
+            <li><strong>第 3 顺位（双备份+百货满减）👉 香港中银卡 & 工行星座银联</strong>：BOCHK App 免费申领一张<strong>「中银万事达扣账卡」</strong>做蓝狮子备份（去大阪门真三井奥莱凭中银卡白领 1,000 日元券）；工行银联绑<strong>云闪付「优计划」</strong>在日韩百货/免税店薅满减。</li>
+            <li><strong>⚠️ 必开开关 & 防 DCC</strong>：每次出国前在 HSBC HK 和 BOCHK App 开启<strong>「海外交易 & 海外 ATM 提款限额开关」</strong>；刷卡遇问选 CNY/HKD 还是当地货币，<strong>永远选 EUR / KRW / JPY</strong>！</li>
           </ul>
         </div>
 
         <div class="tip-card highlight">
-          <h3>🏷️ 日韩高性价比奥莱指南（主攻户外·美式·本土买手店）</h3>
+          <h3>🏷️ 三站奥莱分工 & 折上再折秘诀</h3>
           <ul>
-            <li><strong>大阪必逛 TOP 1：临空城奥莱（Rinku，关西机场前 1 站电车 5 分钟！）</strong>：排在 <code>11.29</code> 回杭前顺路逛 3.5h 零绕路，正面撞上<strong>官方黑五 10 天大促</strong>！抄底 <strong>Snow Peak、北面、始祖鸟奥莱店、Nike/NB/Salomon、拉夫劳伦（国内3–4折）、日系四大买手店（BEAMS / UA / Ships / UR 秋冬大衣 3–5 折）</strong>。（下雨备选市区20分钟车程的<strong>门真三井奥莱+Montbell</strong>）。</li>
-            <li><strong>首尔地铁直达 2 家（不跑远郊）</strong>：① <strong>加山数码园区奥莱群（Mario+现代加山，1/7号线直达）</strong>：本地人扫 4–6 折断码<strong>北面、可隆、Discovery、MLB、NB</strong> 圣地；② <strong>东大门现代城市奥莱（明洞2站路，营业至21:00）</strong>：不占白天时间，吃完晚饭散步去淘鞋服。</li>
-            <li><strong>进门第一铁律</strong>：进日韩奥莱先别买，拿护照去 <strong>Information 客服中心</strong> 免费领<strong>「外国游客专属 9–95 折优惠券册」</strong>，折上再折最后再办免税！</li>
+            <li><strong>🇫🇷🇮🇹 法意奥莱（主攻重奢与羊绒大衣）</strong>：巴黎 RER A线逛 <strong>河谷购物村（La Vallée）</strong>、佛罗伦萨逛 <strong>The Mall</strong>（行前用 Visa/银联白金权益领邀请码去客服中心换 <strong>额外 9 折 VIP 卡</strong>）+ 米兰市中心 <strong>Intrend</strong> 扫 2.5 折 Max Mara 大衣。同店拼单凑满 €1,000+ 冲 <strong>13.5%–15.5%</strong> 阶梯退税！</li>
+            <li><strong>🇯🇵 大阪临空城奥莱（关西机场前1站·主攻户外/美式/日系买手店）</strong>：<code>11.29</code> 晚班机回杭前顺路逛 4h，正面撞上<strong>黑五 10 天大促</strong>！扫 <strong>Snow Peak、北面、始祖鸟奥莱店、拉夫劳伦（3–4折）、BEAMS/UA/Ships 大衣（3–5折）、Nike/NB</strong>。</li>
+            <li><strong>🇰🇷 首尔市区地铁奥莱（主攻韩版户外与鞋服）</strong>：1/7号线 <strong>加山数码园区奥莱群（Mario+现代加山）</strong> 淘 4–6 折北面/可隆/Discovery/MLB；或晚上散步逛明洞2站路的 <strong>东大门现代城市奥莱（至21:00）</strong>。<em>进日韩奥莱先拿护照去客服中心领 9–95 折外国人券再买！</em></li>
           </ul>
         </div>
 
         <div class="tip-card">
-          <h3>✈️ 机票 & 酒店「最低价预订渠道」铁律</h3>
+          <h3>🇰🇷 首尔：免税店「金卡+散客返点」& 10年签通关</h3>
           <ul>
-            <li><strong>机票：比价网看日历 + 航司官网锁票</strong>：用 Google Flights / 天巡无痕比价，看到好价去航司官网/小程序出票（退改最稳）。意大利务必切<strong>「多程/缺口程」</strong>搜 <code>杭州➔罗马 + 米兰➔杭州</code>，票价等同往返且省掉折返高铁钱！</li>
-            <li><strong>欧洲酒店</strong>：<strong>Booking（Genius Lv2/3 享85折+早餐）</strong> 与 <strong>携程海外酒店</strong> 双开对比，先锁「免费取消」，临行前 2–3 周再刷一次看有无降价重订。</li>
-            <li><strong>日韩酒店隐藏入口</strong>：订大阪/首尔酒店必多看一眼 <strong>Agoda</strong>——从支付宝或 Visa 持卡人专属活动页进 Agoda，常有额外 <strong>88折–92折</strong> 折上折。</li>
-          </ul>
-        </div>
-
-        <div class="tip-card">
-          <h3>🇮🇹 意大利：重奢奥莱 9 折 VIP 券 + 15.5% 顶格退税</h3>
-          <ul>
-            <li><strong>买重奢认准意大利</strong>：欧系顶奢（Gucci/Prada/BV/Loro Piana）只在意大利 <strong>佛罗伦萨 The Mall / 米兰 Serravalle 奥莱</strong> 买（日韩奥莱重奢有进口税不划算）；行前用 Visa/银联白金权益领邀请码去客服中心换 <strong>额外 9 折 VIP 卡</strong>，羊绒大衣必逛 <strong>Max Mara 剪标店 Intrend（国内2.5–3折）</strong>。</li>
-            <li><strong>拼单冲 15.5% 阶梯退税</strong>：满 <strong>€70</strong> 起退（约11.5%），同店和同伴凑满 €1,000–€3,000+ 开一张单，退税率飙至 <strong>13.5%–15.5%</strong>！</li>
-            <li><strong>退税别拿现金</strong>：米兰机场核验后<strong>选退回工行星座 Visa 卡或支付宝</strong>（拿欧元现金扣高额手续费白亏 3%–5%）。</li>
-          </ul>
-        </div>
-
-        <div class="tip-card">
-          <h3>🇰🇷 首尔：市区免税店「金卡+散客返点」& 10年签提醒</h3>
-          <ul>
-            <li><strong>免税店隐藏返点（大牌护肤做到国内 3.5–5 折！）</strong>：买雅诗兰黛/海蓝之谜/兰蔻，出发前2–3天找靠谱返点平台（漫韩网/韩客圈等），明洞新世界/乐天现场免费办 <strong>金卡（先打85–95折）+ 报团号（回国再返 15%–30%+）</strong>。<em>⚠️切忌买淘宝送金卡的接送机，会被暗挂团抢返点！</em>（懒人可提前2周下新世界/乐天免税店中文App攒积分线上下单机场提货）。</li>
-            <li><strong>🛂 10年韩签必看</strong>：① 2月杭州办意签时附上<strong>10年韩签+去年东京记录复印件</strong>强力加分；② 每次飞韩国前 <strong>72h 内</strong>在 <code>www.e-arrivalcard.go.kr</code> 免费填电子入境卡；换过新护照先去 <code>www.visa.go.kr</code> 变更护照号。</li>
+            <li><strong>免税店返点（大牌护肤干到国内 3.5–5 折）</strong>：买雅诗兰黛/海蓝之谜/兰蔻，出发前2–3天对接靠谱返点平台（漫韩网/韩客圈等），明洞新世界/乐天现场免费办 <strong>金卡（先打85–95折）+ 报团号（回国再返 15%–30%+）</strong>。<em>⚠️切勿买淘宝送金卡接送机防被暗挂团！</em>（懒人可提前2周下新世界/乐天免税店App攒积分线上下单仁川机场提货）。</li>
+            <li><strong>10年签电子入境卡</strong>：起飞前 <strong>72h 内</strong>上 <code>www.e-arrivalcard.go.kr</code> 免费填报保存二维码；Olive Young 满 ₩15,000 出示护照当场立减税。</li>
           </ul>
         </div>
 
         <div class="tip-card">
           <h3>🇯🇵 日本关西：百货 93/95 折神券 + 药妆双券叠加</h3>
           <ul>
-            <li><strong>百货先领券再买</strong>：梅田阪急 / 大丸心斋桥进门先凭护照领 <strong>5% 外国人券</strong>；出发前刷<strong>大众点评 / 支付宝出境页</strong>，常有百货 <strong>93 折或满减加码券</strong>，叠加 10% 免税 + 11.26 黑五套装。</li>
-            <li><strong>药妆 & 电器城双券</strong>：松本清 / 尚都乐客 / BicCamera 结账前出示外国人专属条码券，享 <strong>10% 免税 + 额外 3%–7% 立减</strong>（合计约 83–87 折）。</li>
-            <li><strong>Montbell 刷工行星座 Visa / 蓝狮子</strong>：Montbell 直营店大多不免税，但含税原价已是国内半价，直接刷工行星座 Visa 拿返现或拍蓝狮子扣低汇日元最香。</li>
+            <li><strong>百货先领券再买</strong>：梅田阪急 / 大丸心斋桥进门先凭护照领 <strong>5% 外国人券</strong>；出发前刷<strong>大众点评 / 支付宝出境页</strong>，常有百货 <strong>93 折或满减加码券</strong>，叠加 10% 免税 + 11.26 黑五专柜套装。</li>
+            <li><strong>药妆 & 电器城双券</strong>：松本清 / 尚都乐客 / BicCamera 结账前出示外国人条码券，享 <strong>10% 免税 + 额外 3%–7% 立减</strong>（合计约 83–87 折）。</li>
+            <li><strong>酒店省钱入口</strong>：订首尔与大阪酒店务必从<strong>支付宝小程序或 Visa 专属页进 Agoda</strong>，比直接打开 App 常多省 8%–12%。</li>
           </ul>
         </div>
       </div>
@@ -647,7 +581,6 @@
   </div>
 
   <script>
-    // 1. Tab Switching
     const tabs = document.querySelectorAll('.main-tab');
     const views = document.querySelectorAll('.view');
     tabs.forEach(btn => {
@@ -659,71 +592,69 @@
       });
     });
 
-    // 2. Monthly To-Do Data (Tailored with Joey's 10-year Korea Visa!)
     const TODOS = [
       {
         month: '2027年 1月中下旬',
-        sub: '筹备五一意大利 · 最关键启动月',
+        sub: '筹备五一法意连线 · 锁早鸟房 + 买深夜黄金航班 + 约杭州法签号',
         items: [
-          { id: 'it-1', tag: 'it', tagLabel: '🇮🇹 意大利', title: '核对护照有效期 & 开始自然留存工资卡流水', desc: '确认护照有效期在 2027.11.15 以后；从 1 月发薪起在工资卡自然留存 ¥3万–5万+ 活期余额（忌递签前临时大额转入）。' },
-          { id: 'it-2', tag: 'it', tagLabel: '🇮🇹 意大利', title: '先锁「可免费取消」的意大利 7 晚四星酒店', desc: 'Booking / 携程先锁罗马(3晚) + 佛罗伦萨(2晚) + 米兰(2晚)可免费取消酒店，锁定早鸟价并直接导出英文预订单供签证用。' },
-          { id: 'it-3', tag: 'it', tagLabel: '🇮🇹 意大利', title: '上 VFS 官网预约 2 月下旬杭州意大利签证中心号', desc: '春节（2.5–2.13）领馆放假，提前约好 2月18日–2月26日 之间去杭州环翼城签证中心递签录指纹的号。' },
-          { id: 'it-4', tag: 'it', tagLabel: '🇮🇹 意大利', title: '蹲五一开口程往返机票好价（罗马进、米兰出）', desc: '关注 5.1 出发、5.8/5.9 返杭的联程或浦东直飞开口票，看到含税 ¥5,500–¥6,200（或含拒签全退险）即可锁票。' }
+          { id: 'eu-1', tag: 'eu', tagLabel: '🇫🇷🇮🇹 法意', title: '核对护照有效期是否在 2028.06.01 以后 & 自然留存工资卡流水', desc: '若护照在2028年6月前到期，1月初先在杭州换新护照；工资卡从1月起自然留存 ¥3万–5万+ 活期余额。' },
+          { id: 'eu-2', tag: 'eu', tagLabel: '🇫🇷🇮🇹 法意', title: '先锁「可免费取消」的巴黎(4晚) + 佛罗伦萨/米兰(3晚)点名四星酒店', desc: 'Booking/携程锁巴黎9区歌剧院 Astotel 旗下四星(4晚) + 佛罗伦萨 c-hotels / 米兰 Glam Milano(3晚)，确保法国晚数最多以合规申法签。' },
+          { id: 'eu-3', tag: 'eu', tagLabel: '🇫🇷🇮🇹 法意', title: '抢 1.15–2.3 黄金期买开口机票（4/30深夜飞5/1早到巴黎，5/8晚米兰回）', desc: '切「多程」搜 杭州/浦东➔巴黎CDG + 米兰MXP➔杭州/浦东，完美卡准5.1申根生效日、白赚1整天且省掉5/8当晚房费！' },
+          { id: 'eu-4', tag: 'eu', tagLabel: '🇫🇷🇮🇹 法意', title: '上 TLScontact 官网预约 2 月下旬杭州法国签证中心递签号', desc: '地址：杭州市上城区环站东路859号金龙中心铭腾大厦A座705-707室，约春节复工后（2.18–2.26）录指纹。' }
         ]
       },
       {
         month: '2027年 2月下旬（春节复工后第1–2周）',
-        sub: '意大利递签 + 抢意铁4折早鸟票',
+        sub: '杭州法签极速递签（冲半年/1年多次！）+ 锁跨国早鸟票',
         items: [
-          { id: 'it-5', tag: 'it', tagLabel: '🇮🇹 意大利', title: '去杭州签证中心递签录指纹（附上你的10年韩签复印件！）', desc: '带齐英文在职证明+营业执照复印件、3–6个月流水、机酒预订单、3万欧申根险，并附上韩国10年多次签与去年东京出入境记录加分。' },
-          { id: 'it-6', tag: 'it', tagLabel: '🇮🇹 意大利', title: '出签后买意铁（Trenitalia / Italo）城际高铁早鸟票', desc: '提前 2 个月买「罗马 ➔ 佛罗伦萨 ➔ 米兰」Super Economy 早鸟票仅 €15–€25/段（比临期省一半）。' },
-          { id: 'it-7', tag: 'it', tagLabel: '🇮🇹 意大利', title: '设闹钟抢梵蒂冈博物馆 & 罗马斗兽场官网门票', desc: '梵蒂冈博物馆提前 60 天放票（约 3 月初抢），罗马斗兽场提前 30 天放票（约 4 月初抢）。' }
+          { id: 'eu-5', tag: 'eu', tagLabel: '🇫🇷🇮🇹 法意', title: '递签前 3–5 天拉最新银行流水 + 附上「韩10年+日3年」双多次签复印件递签', desc: '流水打印距递签不得超15天！附上日韩双多次签与大厂在职证明，在法签中心递交（使馆24–48h审理，3–8工作日到手）。' },
+          { id: 'eu-6', tag: 'eu', tagLabel: '🇫🇷🇮🇹 法意', title: '出签核对生效日后，买「巴黎➔意大利」早鸟机票/TGV高铁 & 意铁车票', desc: '提前2个月锁 5月5日 巴黎飞佛罗伦萨/米兰早班机（€50–80）或 TGV 高铁早鸟票，以及意铁 Super Economy 4折票。' },
+          { id: 'eu-7', tag: 'eu', tagLabel: '🇫🇷🇮🇹 法意', title: '预约卢浮宫官网分时门票（必须提前约！）& 米兰大教堂登顶票', desc: '五一卢浮宫现场不售当日票，务必在官网提前锁定上午首波入场时段。' }
         ]
       },
       {
         month: '2027年 4月下旬',
-        sub: '五一意大利行前 1 周准备',
+        sub: '五一法意出发前 1 周准备',
         items: [
-          { id: 'it-8', tag: 'it', tagLabel: '🇮🇹 意大利', title: '报名工行星座 Visa 境外返现 + 开启汇丰蓝狮子海外交易/取现开关', desc: '工行 App 报名「1%无上限+爱购全球返现」；HSBC HK App 逢低换好欧元并开启蓝狮子海外消费与ATM提款限额，订好 The Mall 大巴，5.1 出发！' }
+          { id: 'eu-8', tag: 'eu', tagLabel: '🇫🇷🇮🇹 法意', title: '报名工行星座 Visa Q2 返现 + 汇丰蓝狮子逢低换欧元 & 开海外提款开关', desc: '工行 App 报「1%笔笔返+爱购全球」；HSBC HK / BOCHK App 打开海外交易与海外ATM提款限额；领河谷村/The Mall 9折VIP码，4/30深夜出发！' }
         ]
       },
       {
         month: '2027年 7月中旬',
-        sub: '锁 9 月首尔白菜机酒（免办韩签！）+ 提前抢锁 11 月底大阪酒店',
+        sub: '锁 9 月首尔白菜机酒 + 提前 4 个月抢锁 11 月底大阪红叶季神店！',
         items: [
-          { id: 'kr-1', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '核对韩国 10 年多次签状态 & 锁萧山直飞首尔特价机票', desc: '你已有 10 年韩签无需办签！若换过新护照记得在 visa.go.kr 更新护照号；看到 9.2–9.5 萧山直飞仁川往返 ¥1,200–1,600 直接出票。' },
-          { id: 'kr-2', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '预订首尔明洞 / 乙支路入口四星酒店（3晚或4晚）', desc: '9月初属暑期后淡季，¥600–850/晚即可订到 L7 明洞 / Nine Tree / Four Points 等核心地铁口酒店。' },
-          { id: 'jp-1', tag: 'jp', tagLabel: '🇯🇵 日本', title: '⚠️ 提前 4 个月先锁 11.25–11.29 大阪梅田/心斋桥可取消酒店', desc: '11月底是关西红叶第一旺季！趁 7 月底平台未涨价先锁好大阪梅田/心斋桥四星（¥800–1,000/晚），比 10 月订立省 ¥1,000+。' }
+          { id: 'kr-1', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '7.10–7.25 锁萧山直飞首尔周四早班特价机票（10年韩签免办签！）', desc: '买 9.2(周四)上午去 + 9.5/9.6下午回 萧山直飞仁川票（目标 ¥1,200–1,500）；若换过新护照在 visa.go.kr 免费更新护照号。' },
+          { id: 'kr-2', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '从支付宝进 Agoda 锁首尔乙支路2号线四星酒店（Nine Tree II / 福朋 / L7）', desc: '淡季 ¥620–850/晚拿下地铁2号线口四星，一线直达圣水洞与江南。' },
+          { id: 'jp-1', tag: 'jp', tagLabel: '🇯🇵 日本', title: '⚠️ 提前 4 个月抢锁 11.25–11.29 大阪梅田「阪急龙仕柏 / Intergate」可取消房', desc: '11月底关西红叶最旺季！7月中旬趁未涨价先锁好大阪梅田/本町四星（¥780–1,100/晚），比住京都省一半房费！' }
         ]
       },
       {
         month: '2027年 8月中下旬',
-        sub: '首尔出发前 2–3 周（预约变美 + 卡点 9 月大促）',
+        sub: '首尔行前 2–3 周（预约变美 + 对接免税店返点 + 电子入境卡）',
         items: [
-          { id: 'kr-3', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '预约清潭洞发廊 / 江南皮肤科 & 盯 Olive Young 9月大促海报', desc: 'Olive Young 秋季大促通常 8月底或 9月1日开启连促7天，提前列好必囤清单，并领好新世界/乐天免税店金卡返点。' },
-          { id: 'kr-4', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '出发前 72 小时内免费填报韩国电子入境卡（e-Arrival Card）', desc: '8月30日后登录官网 www.e-arrivalcard.go.kr 免费填报保存二维码（10年签每次入境也需填报），9.2 丝滑飞首尔！' }
+          { id: 'kr-3', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '预约清潭洞发廊/江南皮肤科 + 对接市区免税店散客金卡返点团号', desc: '盯 Olive Young 9月大促官宣海报列好清单；报名工行 Q3 境外返现，确认汇丰港币户余额充足。' },
+          { id: 'kr-4', tag: 'kr', tagLabel: '🇰🇷 首尔', title: '8月30日后（起飞前72h内）免费填报韩国 e-Arrival Card 电子入境卡', desc: '登录官网 www.e-arrivalcard.go.kr 免费填报截图二维码，9.2 直飞首尔！' }
         ]
       },
       {
         month: '2027年 9月下旬 – 10月下旬',
-        sub: '筹备 11 月底日本关西红叶 & 黑五收官行',
+        sub: '锁大阪「周一晚班回程机票」+ 抢岚山小火车（3年日签免办签！）',
         items: [
-          { id: 'jp-2', tag: 'jp', tagLabel: '🇯🇵 日本', title: '9月底–10月初锁杭州萧山直飞大阪关西往返机票', desc: '11.25–11.29 非国内法定假，蹲萧山直飞关西含税 ¥1,800–¥2,300 好价果断锁票。' },
-          { id: 'jp-3', tag: 'jp', tagLabel: '🇯🇵 日本', title: '10月中旬办理/核对日本签证', desc: '若去年 12 月东京办的是单次签，10月中旬找旅行社办新单次电子签（约 ¥220，一周出）或顺手升级三年多次签。' },
-          { id: 'jp-4', tag: 'jp', tagLabel: '🇯🇵 日本', title: '10月25日前后抢京都岚山嵯峨野观光小火车票', desc: '红叶季岚山小火车提前整整 1 个月官网放票，设好闹钟准点抢。' }
+          { id: 'jp-2', tag: 'jp', tagLabel: '🇯🇵 日本', title: '9.20–10.8 锁萧山直飞大阪机票（回程必买 11.29 下午 16:30–20:00 晚班机！）', desc: '3年日签在手直接买票！回程买晚班机专为 11.29 上午顺路逛关西机场前1站「临空城奥莱」黑五大促留足 4 小时！' },
+          { id: 'jp-3', tag: 'jp', tagLabel: '🇯🇵 日本', title: '10月25日前后设闹钟抢京都岚山嵯峨野观光小火车票', desc: '红叶季岚山小火车提前整整 1 个月官网放票，准点抢锁。' }
         ]
       },
       {
         month: '2027年 11月中旬',
-        sub: '日本出发前 1 周准备',
+        sub: '日本红叶 & 黑五收官行前 1 周准备',
         items: [
-          { id: 'jp-5', tag: 'jp', tagLabel: '🇯🇵 日本', title: '填好 Visit Japan Web & 给手机 Suica 西瓜卡充值', desc: '生成入境与免税二维码，确认 Apple Wallet 西瓜卡余额充足。' },
-          { id: 'jp-6', tag: 'jp', tagLabel: '🇯🇵 日本', title: '锁梅田百货黑五清单 + 汇丰蓝狮子逢低换日元 + 回程排入临空城奥莱', desc: '11.25–28 逛京都红叶与大阪百货/Montbell，11.29 回程飞杭州前留 3.5h 顺路扫关西机场前1站的「临空城奥莱」黑五大促！' }
+          { id: 'jp-4', tag: 'jp', tagLabel: '🇯🇵 日本', title: '填好 Visit Japan Web + 报名工行 Q4 返现 + 汇丰蓝狮子逢低换日元', desc: '确认手机 Suica 西瓜卡余额，刷大众点评/支付宝领梅田阪急/大丸 93–95 折神券与药妆双券。' },
+          { id: 'jp-5', tag: 'jp', tagLabel: '🇯🇵 日本', title: '锁定京都红叶 + 11.26 大阪黑五 + 11.29 临空城奥莱收官采购清单', desc: '白天29分钟JR逛京都枫叶，晚上梅田扫 Montbell/始祖鸟/北面紫标/专柜护肤，回程临空城扫拉夫劳伦与BEAMS大衣满载回杭！' }
         ]
       }
     ];
 
-    const STORAGE_KEY = 'joey_2027_travel_todos_v1';
+    const STORAGE_KEY = 'joey_2027_travel_todos_v2';
     let savedState = {};
     try { savedState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
     let currentFilter = 'all';
@@ -756,7 +687,7 @@
 
         visibleItems.forEach(it => {
           const isDone = !!savedState[it.id];
-          const badgeClass = it.tag === 'it' ? 'b-amber' : (it.tag === 'kr' ? 'b-green' : 'b-rose');
+          const badgeClass = it.tag === 'eu' ? 'b-purple' : (it.tag === 'kr' ? 'b-green' : 'b-rose');
           const itemEl = document.createElement('label');
           itemEl.className = 'todo-item' + (isDone ? ' done' : '');
           itemEl.innerHTML = `
@@ -802,34 +733,33 @@
       }
     });
 
-    // 3. Budget Calculator (2-person shared vs 1-person solo)
     const BUDGET_DATA = [
       {
-        name: '🇮🇹 意大利（罗马+佛罗伦萨+米兰）',
-        date: '2027.05.01–05.09（9天7晚 · 请3天假）',
-        flight: [5500, 7200],
-        nights: '7 晚',
-        roomRate: '¥1,100 – ¥1,600 / 晚',
-        hotelRoomTotal: [7700, 11200],
-        note: '另加申根签+保险约 ¥900/人'
+        name: '🇫🇷🇮🇹 法意连线（巴黎4晚 + 佛罗伦萨/米兰3晚）',
+        date: '2027.05.01–05.09（9天7晚 · 4/30深夜飞5/8晚回）',
+        flight: [5100, 6800],
+        nights: '7 晚（5/8晚班机回立省1晚房费）',
+        roomRate: '巴黎 ¥1,250–1,650｜意 ¥1,050–1,500',
+        hotelRoomTotal: [8000, 11400],
+        note: '杭州法签+申根险约 ¥900–1,020/人（冲半年/1年多次）'
       },
       {
         name: '🇰🇷 韩国 · 首尔（9月秋季大促档）',
-        date: '2027.09.02–09.05/06（4–5天, 按4晚计）',
+        date: '2027.09.02–09.06（按5天4晚计；若4天3晚再省~¥700）',
         flight: [1200, 1800],
-        nights: '4 晚（若住3晚再省¥350）',
+        nights: '4 晚（乙支路2号线 Nine Tree II / 福朋）',
         roomRate: '¥600 – ¥900 / 晚',
         hotelRoomTotal: [2400, 3600],
         note: '10年韩签已备，签证费 ¥0 ✅'
       },
       {
-        name: '🇯🇵 日本 · 京都+大阪（红叶×黑五档）',
-        date: '2027.11.25–11.29（5天4晚 · 请3天假）',
+        name: '🇯🇵 日本 · 京都+大阪（红叶×黑五×临空城奥莱）',
+        date: '2027.11.25–11.29（5天4晚 · 11/29晚班机回）',
         flight: [1800, 2600],
-        nights: '4 晚（连住大阪梅田/心斋桥）',
+        nights: '4 晚（大阪梅田阪急龙仕柏 / Intergate）',
         roomRate: '¥800 – ¥1,200 / 晚',
         hotelRoomTotal: [3200, 4800],
-        note: '住大阪逛京都，比住京都省一半房费'
+        note: '3年日签已备，签证费 ¥0 ✅｜住大阪省京都一半房费'
       }
     ];
 
@@ -879,43 +809,40 @@
       sumTr.innerHTML = `
         <td>2027 全年 3 趟固定机酒总计<br><small>${budgetMode === 'duo' ? '按 2 人同行平摊房费计算' : '按 1 人全程独住整间四星计算'}</small></td>
         <td class="price-strong">${fmt(fMin)} – ${fmt(fMax)}</td>
-        <td>共 14–15 晚核心四星</td>
+        <td>共 15 晚核心四星</td>
         <td class="price-strong">${fmt(hMin)} – ${fmt(hMax)}</td>
         <td class="price-strong">${fmt(grandMin)} – ${fmt(grandMax)}</td>
       `;
       tbody.appendChild(sumTr);
 
-      const wMin = (grandMin / 10000).toFixed(2);
-      const wMax = (grandMax / 10000).toFixed(2);
-      document.getElementById('hero-budget').textContent = `¥${wMin}万–${wMax}万`;
+      document.getElementById('hero-budget').textContent = `¥${(grandMin/10000).toFixed(2)}万–${(grandMax/10000).toFixed(2)}万`;
       document.getElementById('hero-budget-sub').textContent =
         budgetMode === 'duo' ? '2人同行人均（含税机票+四星酒店）' : '1人独住整间（含税机票+四星酒店）';
 
-      // Render End-to-End All-in Table
       const ALLIN_ROWS = [
-        { label: '① 签证 + 强制/旅游保险', sub: '意签¥788+申根险+杂费｜韩10年签¥0+险｜日单次签+险', it: [900, 1020], kr: [30, 50], jp: [230, 310] },
-        { label: '② 往返含税机票（含托运）', sub: '杭州出发开口联程/直飞，含20–23kg行李额', it: [5500, 7200], kr: [1200, 1800], jp: [1800, 2600] },
-        { label: budgetMode === 'duo' ? '③ 核心四星酒店（2人平摊）' : '③ 核心四星酒店（1人独住）', sub: '意7晚 + 韩4晚(若3晚省¥350) + 大阪4晚', it: [Math.round(7700*factor), Math.round(11200*factor)], kr: [Math.round(2400*factor), Math.round(3600*factor)], jp: [Math.round(3200*factor), Math.round(4800*factor)] },
-        { label: '④ 酒店城市旅游税 / 住宿税', sub: '⚠️ 意大利四星退房必交 €5–7.5/人/晚｜大阪百元级', it: [370, 400], kr: [0, 0], jp: [20, 40] },
-        { label: '⑤ 城际高铁 + 机场&市内交通', sub: '含萧山往返、意铁早鸟票、The Mall大巴、地铁打车', it: [1050, 1550], kr: [320, 520], jp: [350, 550] },
-        { label: '⑥ 全程餐饮 + 咖啡下午茶', sub: '意含餐厅桌布费Coperto｜韩烤肉酱蟹｜日烧肉鳗鱼', it: [3000, 4400], kr: [1400, 2100], jp: [1500, 2250] },
-        { label: '⑦ 必看景点门票 + 漫游流量卡', sub: '斗兽场/梵蒂冈/百花大教堂｜南山塔｜清水寺/岚山小火车/eSIM', it: [700, 950], kr: [150, 280], jp: [380, 580] }
+        { label: '① 签证 + 强制/旅游保险', sub: '法签+申根险¥900–1020｜韩10年签¥0+险｜日3年签¥0+险', eu: [900, 1020], kr: [30, 50], jp: [30, 50] },
+        { label: '② 往返含税机票（含托运）', sub: '巴黎进米兰出开口程｜萧山直飞首尔/大阪（含20–23kg行李）', eu: [5100, 6800], kr: [1200, 1800], jp: [1800, 2600] },
+        { label: budgetMode === 'duo' ? '③ 点名四星酒店（2人平摊）' : '③ 点名四星酒店（1人独住）', sub: '巴黎4晚+意3晚｜首尔乙支路4晚｜大阪梅田4晚', eu: [Math.round(8000*factor), Math.round(11400*factor)], kr: [Math.round(2400*factor), Math.round(3600*factor)], jp: [Math.round(3200*factor), Math.round(4800*factor)] },
+        { label: '④ 酒店城市旅游税 / 住宿税', sub: '⚠️ 巴黎四星约€8.1/人/晚 + 意大利€6–7/人/晚｜大阪百元级', eu: [390, 450], kr: [0, 0], jp: [20, 40] },
+        { label: '⑤ 跨国交通 + 高铁 & 市内机场交通', sub: '含萧山往返、巴黎➔意快飞/高铁、意铁早鸟、奥莱大巴、地铁', eu: [1150, 1650], kr: [320, 520], jp: [350, 550] },
+        { label: '⑥ 全程餐饮 + 咖啡下午茶', sub: '巴黎法餐Bistro+意式牛排Gelato｜首尔韩牛酱蟹｜关西烧肉鳗鱼', eu: [3100, 4500], kr: [1400, 2100], jp: [1500, 2250] },
+        { label: '⑦ 必看景点门票 + 漫游流量卡', sub: '卢浮宫/塞纳河游船/百花大教堂/米兰登顶｜南山塔｜清水寺/岚山/eSIM', eu: [700, 950], kr: [150, 280], jp: [380, 580] }
       ];
 
       const allinBody = document.getElementById('allin-tbody');
       allinBody.innerHTML = '';
-      let itTot = [0,0], krTot = [0,0], jpTot = [0,0];
+      let euTot = [0,0], krTot = [0,0], jpTot = [0,0];
 
       ALLIN_ROWS.forEach(r => {
-        itTot[0] += r.it[0]; itTot[1] += r.it[1];
+        euTot[0] += r.eu[0]; euTot[1] += r.eu[1];
         krTot[0] += r.kr[0]; krTot[1] += r.kr[1];
         jpTot[0] += r.jp[0]; jpTot[1] += r.jp[1];
-        const cLo = r.it[0] + r.kr[0] + r.jp[0];
-        const cHi = r.it[1] + r.kr[1] + r.jp[1];
+        const cLo = r.eu[0] + r.kr[0] + r.jp[0];
+        const cHi = r.eu[1] + r.kr[1] + r.jp[1];
         const tr = document.createElement('tr');
         tr.innerHTML = `
           <td><strong>${r.label}</strong><div style="font-size:12px;color:var(--muted);">${r.sub}</div></td>
-          <td class="price-strong">${fmt(r.it[0])}–${fmt(r.it[1])}</td>
+          <td class="price-strong">${fmt(r.eu[0])}–${fmt(r.eu[1])}</td>
           <td class="price-strong">${r.kr[1] === 0 ? '¥0' : fmt(r.kr[0]) + '–' + fmt(r.kr[1])}</td>
           <td class="price-strong">${fmt(r.jp[0])}–${fmt(r.jp[1])}</td>
           <td class="price-strong" style="color:var(--rose);">${fmt(cLo)}–${fmt(cHi)}</td>
@@ -923,19 +850,20 @@
         allinBody.appendChild(tr);
       });
 
-      const allLo = itTot[0] + krTot[0] + jpTot[0];
-      const allHi = itTot[1] + krTot[1] + jpTot[1];
+      const allLo = euTot[0] + krTot[0] + jpTot[0];
+      const allHi = euTot[1] + krTot[1] + jpTot[1];
       const allTr = document.createElement('tr');
       allTr.className = 'sum-row';
       allTr.innerHTML = `
         <td>2027 全年「非购物硬性全包总成本」<br><small>从出杭州家门到回家门全部硬开销（中位数约 ${fmt(Math.round((allLo+allHi)/2))}）</small></td>
-        <td class="price-strong">${fmt(itTot[0])}–${fmt(itTot[1])}</td>
+        <td class="price-strong">${fmt(euTot[0])}–${fmt(euTot[1])}</td>
         <td class="price-strong">${fmt(krTot[0])}–${fmt(krTot[1])}</td>
         <td class="price-strong">${fmt(jpTot[0])}–${fmt(jpTot[1])}</td>
         <td class="price-strong">${fmt(allLo)}–${fmt(allHi)}</td>
       `;
       allinBody.appendChild(allTr);
 
+      document.getElementById('hero-allin').textContent = `¥${(allLo/10000).toFixed(2)}万–${(allHi/10000).toFixed(2)}万`;
       document.getElementById('allin-tier1').textContent = `${fmt(allLo + 15000)} – ${fmt(allHi + 22000)} / 人`;
       document.getElementById('allin-tier2').textContent = `${fmt(allLo + 30000)} – ${fmt(allHi + 50000)} / 人`;
     }
