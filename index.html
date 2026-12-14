@@ -274,8 +274,8 @@
     <nav class="main-tabs" aria-label="主导航">
       <button class="main-tab active" data-tab="overview">🗺️ 三站行程 & 必买清单</button>
       <button class="main-tab" data-tab="timeline">✅ 月度执行清单 <span class="tab-count" id="todo-badge">0/18</span></button>
-      <button class="main-tab" data-tab="budget">💰 机酒成本拆分账单</button>
-      <button class="main-tab" data-tab="visa">💳 神卡渠道 & 退税抄底秘籍</button>
+      <button class="main-tab" data-tab="budget">💰 从头到尾全口径总预算</button>
+      <button class="main-tab" data-tab="visa">⚠️ 签证时效红线 & 神卡抄底</button>
     </nav>
 
     <!-- TAB 1: OVERVIEW -->
@@ -477,6 +477,46 @@
 
       <div class="section-head" style="margin-top:28px;">
         <div>
+          <div class="sec-eyebrow">END-TO-END ALL-IN COST</div>
+          <h2>从出家门到回家门 · 全年 7 大硬性支出全口径总表</h2>
+        </div>
+        <p>已把极易漏算的申根签+强制险、意大利退房必交城市税、意铁城际高铁、三站餐饮、门票及流量卡全部算入。</p>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>费用科目（不含购物/医美）</th>
+                <th>🇮🇹 意大利（9天7晚）</th>
+                <th>🇰🇷 首尔（按5天4晚计）</th>
+                <th>🇯🇵 京都+大阪（5天4晚）</th>
+                <th>2027 全年三站科目小计</th>
+              </tr>
+            </thead>
+            <tbody id="allin-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="compare-grid" style="grid-template-columns:repeat(2,1fr);margin-bottom:10px;">
+        <div class="cmp-card rec">
+          <span class="badge b-green">🛍️ 加上「克制实用档」购物 & 美发（+¥1.5万–2.2万）</span>
+          <h4>全年落地全包总盘子（硬成本 + 实用买买买）</h4>
+          <div class="cmp-price" id="allin-tier1">¥40,550 – ¥58,400 / 人</div>
+          <p>参考配置：意大利买 1 件 Intrend 羊绒大衣 + 1 只奥莱轻奢包/墨镜（¥7k–10k）；首尔做头发 + OY大促囤护肤 + 圣水秋装（¥3.5k–5.5k）；日本黑五买 Montbell/北面羽绒冲锋衣 + 专柜护肤 + 临空城运动鞋（¥4.5k–6.5k）。</p>
+        </div>
+        <div class="cmp-card">
+          <span class="badge b-rose">💎 加上「尽兴扫货+轻医美档」（+¥3.0万–5.0万）</span>
+          <h4>全年落地全包总盘子（硬成本 + 大牌包&医美畅买）</h4>
+          <div class="cmp-price" id="allin-tier2">¥55,550 – ¥86,400 / 人</div>
+          <p>参考配置：意大利入手 1 只一线重奢包（LV/Gucci/Celine）+ Max Mara 大衣（¥1.5万–2.8万）；首尔做头发 + 江南皮肤科光电/丽珠兰 + 免税店大牌套组（¥7k–1.1万）；日本黑五扫始祖鸟/北面紫标/三宅一生 + 贵妇护肤（¥8k–1.2万）。</p>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-top:28px;">
+        <div>
           <div class="sec-eyebrow">PLAN COMPARISON</div>
           <h2>微调方案成本横向参照（按2人同行人均）</h2>
         </div>
@@ -510,9 +550,20 @@
     <section class="view" id="view-visa">
       <div class="section-head">
         <div>
-          <div class="sec-eyebrow">YOUR WALLET · OUTLETS · TAX REFUND</div>
-          <h2>你的手头神卡最优刷法、日韩意奥莱 & 退税抄底秘籍</h2>
+          <div class="sec-eyebrow">VISA DEADLINES · WALLET · OUTLETS</div>
+          <h2>签证有效期红线预警、你的神卡最优刷法 & 三国抄底秘籍</h2>
         </div>
+      </div>
+
+      <div class="tip-card" style="border:1.5px solid #e7b5b0;background:#fff7f6;margin-bottom:16px;">
+        <h3 style="color:#a62c22;margin:0 0 10px;">🚨 极易踩雷！2027 三国签证与护照「有效期 / 时效」5 条红线</h3>
+        <ul style="margin:0;padding-left:18px;font-size:13.8px;color:#4a2c2a;line-height:1.65;">
+          <li><strong>1. 意大利申根首签「卡天卡生效日 + 单次入境」陷阱（不是默认给半年！）</strong>：首次办意签，领馆通常会<strong>严格按你交的机票日期批生效日和停留天数</strong>（例如交 5.1–5.8 行程，签证往往批 <code>5.1生效、可停留8–10天、单次入境 01</code>，仅在失效日多给15天缓冲）。<strong>⚠️ 绝不能在出签后把去程机票改早到 4月30日落地（差1天都会被航司拒载），中途也绝不能出申根区（如去英国/土耳其）再回米兰坐飞机！</strong></li>
+          <li><strong>2. 申根签「最早提前 6 个月办 + 银行流水 15 天保鲜期」</strong>：5.1 出发最早前一年11月就能递签（我们排在 2 月下旬递签正处黄金期）；但注意<strong>工资卡流水打印日期距递签当天不能超过 15 天</strong>（太早打出来的流水杭州签证中心拒收，递签前一周内再去拉！）。</li>
+          <li><strong>3. 你的护照有效期必须到「2028 年 6 月 1 日」以后！</strong>：虽然申根只要求离境后护照剩 3 个月有效期，但中东转机航司及 9 月韩国、11 月底日本均要求<strong>入境时护照有效期 ≥ 6 个月</strong>。若护照在 2028 年上半年到期，务必在 <strong>2027年1月初先换新护照</strong>，再用新护照办意签 + 在 <code>visa.go.kr</code> 免费变更韩国10年签护照号！</li>
+          <li><strong>4. 日本单次电子签有效期「只有 3 个月（90天）」—— 千万别办早了！</strong>：日本单次签从<strong>下签日算起 90 天内必须入境</strong>（三年多次签也要求下签后 3 个月内完成首飞）。你 <code>11.25</code> 才飞大阪，<strong>绝不能在 8 月底前办日签</strong>（否则没出发就过期作废了！），必须卡在 <strong>9月下旬 – 10月中旬</strong> 再递交！</li>
+          <li><strong>5. 欧盟 EES 生物识别通关 & 免办 ETIAS 提醒</strong>：首次持新申根签在罗马机场入境需走人工通道录指纹拍照，落地当天预留 <strong>60–90 分钟</strong> 出关，别把第一天的意铁车票买太紧。（注：ETIAS 仅针对免签国护照，中国护照持申根签入境<strong>无需</strong>办 ETIAS，谨防收费代办诈骗）。</li>
+        </ul>
       </div>
 
       <div class="tips-grid">
@@ -817,6 +868,54 @@
       document.getElementById('hero-budget').textContent = `¥${wMin}万–${wMax}万`;
       document.getElementById('hero-budget-sub').textContent =
         budgetMode === 'duo' ? '2人同行人均（含税机票+四星酒店）' : '1人独住整间（含税机票+四星酒店）';
+
+      // Render End-to-End All-in Table
+      const ALLIN_ROWS = [
+        { label: '① 签证 + 强制/旅游保险', sub: '意签¥788+申根险+杂费｜韩10年签¥0+险｜日单次签+险', it: [900, 1020], kr: [30, 50], jp: [230, 310] },
+        { label: '② 往返含税机票（含托运）', sub: '杭州出发开口联程/直飞，含20–23kg行李额', it: [5500, 7200], kr: [1200, 1800], jp: [1800, 2600] },
+        { label: budgetMode === 'duo' ? '③ 核心四星酒店（2人平摊）' : '③ 核心四星酒店（1人独住）', sub: '意7晚 + 韩4晚(若3晚省¥350) + 大阪4晚', it: [Math.round(7700*factor), Math.round(11200*factor)], kr: [Math.round(2400*factor), Math.round(3600*factor)], jp: [Math.round(3200*factor), Math.round(4800*factor)] },
+        { label: '④ 酒店城市旅游税 / 住宿税', sub: '⚠️ 意大利四星退房必交 €5–7.5/人/晚｜大阪百元级', it: [370, 400], kr: [0, 0], jp: [20, 40] },
+        { label: '⑤ 城际高铁 + 机场&市内交通', sub: '含萧山往返、意铁早鸟票、The Mall大巴、地铁打车', it: [1050, 1550], kr: [320, 520], jp: [350, 550] },
+        { label: '⑥ 全程餐饮 + 咖啡下午茶', sub: '意含餐厅桌布费Coperto｜韩烤肉酱蟹｜日烧肉鳗鱼', it: [3000, 4400], kr: [1400, 2100], jp: [1500, 2250] },
+        { label: '⑦ 必看景点门票 + 漫游流量卡', sub: '斗兽场/梵蒂冈/百花大教堂｜南山塔｜清水寺/岚山小火车/eSIM', it: [700, 950], kr: [150, 280], jp: [380, 580] }
+      ];
+
+      const allinBody = document.getElementById('allin-tbody');
+      allinBody.innerHTML = '';
+      let itTot = [0,0], krTot = [0,0], jpTot = [0,0];
+
+      ALLIN_ROWS.forEach(r => {
+        itTot[0] += r.it[0]; itTot[1] += r.it[1];
+        krTot[0] += r.kr[0]; krTot[1] += r.kr[1];
+        jpTot[0] += r.jp[0]; jpTot[1] += r.jp[1];
+        const cLo = r.it[0] + r.kr[0] + r.jp[0];
+        const cHi = r.it[1] + r.kr[1] + r.jp[1];
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><strong>${r.label}</strong><div style="font-size:12px;color:var(--muted);">${r.sub}</div></td>
+          <td class="price-strong">${fmt(r.it[0])}–${fmt(r.it[1])}</td>
+          <td class="price-strong">${r.kr[1] === 0 ? '¥0' : fmt(r.kr[0]) + '–' + fmt(r.kr[1])}</td>
+          <td class="price-strong">${fmt(r.jp[0])}–${fmt(r.jp[1])}</td>
+          <td class="price-strong" style="color:var(--rose);">${fmt(cLo)}–${fmt(cHi)}</td>
+        `;
+        allinBody.appendChild(tr);
+      });
+
+      const allLo = itTot[0] + krTot[0] + jpTot[0];
+      const allHi = itTot[1] + krTot[1] + jpTot[1];
+      const allTr = document.createElement('tr');
+      allTr.className = 'sum-row';
+      allTr.innerHTML = `
+        <td>2027 全年「非购物硬性全包总成本」<br><small>从出杭州家门到回家门全部硬开销（中位数约 ${fmt(Math.round((allLo+allHi)/2))}）</small></td>
+        <td class="price-strong">${fmt(itTot[0])}–${fmt(itTot[1])}</td>
+        <td class="price-strong">${fmt(krTot[0])}–${fmt(krTot[1])}</td>
+        <td class="price-strong">${fmt(jpTot[0])}–${fmt(jpTot[1])}</td>
+        <td class="price-strong">${fmt(allLo)}–${fmt(allHi)}</td>
+      `;
+      allinBody.appendChild(allTr);
+
+      document.getElementById('allin-tier1').textContent = `${fmt(allLo + 15000)} – ${fmt(allHi + 22000)} / 人`;
+      document.getElementById('allin-tier2').textContent = `${fmt(allLo + 30000)} – ${fmt(allHi + 50000)} / 人`;
     }
 
     document.querySelectorAll('.mode-btn').forEach(btn => {
